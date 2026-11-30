@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796045397409,
+  "lastUpdate": 1796045945515,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -62183,6 +62183,52 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 876.704,
             "range": "876.936",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "b8d3317e3b32c1031bd1d2ecbaf4f979f8bd1ed7",
+          "message": "Update to gradlew 9.9.2",
+          "timestamp": "2026-11-25T21:35:03Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/b8d3317e3b32c1031bd1d2ecbaf4f979f8bd1ed7"
+        },
+        "date": 1796045945458,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7177,
+            "range": "44.7178",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.6214,
+            "range": "48.6232",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 474.916,
+            "range": "474.994",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 986.443,
+            "range": "994.176",
             "unit": "ns"
           }
         ]
