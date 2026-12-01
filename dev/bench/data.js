@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796151218341,
+  "lastUpdate": 1796151486426,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -318062,6 +318062,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 4911.18,
             "range": "4979.01",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "2a3ff8e061c607b32bea0c025b510dd41d494c82",
+          "message": "Add OpenTelemetry C# implementation",
+          "timestamp": "2026-12-01T17:20:02+01:00",
+          "tree_id": "21caa1f6869ed9b4abbd6a3e9221ba7794d1c3ab",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/2a3ff8e061c607b32bea0c025b510dd41d494c82"
+        },
+        "date": 1796151486369,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1205,
+            "range": "37.1221",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 38.3039,
+            "range": "38.3524",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 7500.75,
+            "range": "7543.06",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3892.69,
+            "range": "3953.34",
             "unit": "ns"
           }
         ]
