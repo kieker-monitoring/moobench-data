@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796167346300,
+  "lastUpdate": 1796168511638,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -318996,6 +318996,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3962.72,
             "range": "4017.84",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "c98efbace88547efabee28e578750e223ca0beab",
+          "message": "Add Otel go implementation",
+          "timestamp": "2026-12-01T19:44:37+01:00",
+          "tree_id": "f889a77475813cc7c58bf2144d928109d4f87a8e",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/c98efbace88547efabee28e578750e223ca0beab"
+        },
+        "date": 1796168511568,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.5148,
+            "range": "44.5149",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 44.7953,
+            "range": "44.7956",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 10300.2,
+            "range": "10485.1",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 5296.59,
+            "range": "5356.43",
             "unit": "ns"
           }
         ]
