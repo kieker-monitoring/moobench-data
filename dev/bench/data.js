@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796138373786,
+  "lastUpdate": 1796139798354,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -317222,6 +317222,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3775.67,
             "range": "3835.73",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "188520764+Marcel-Ha@users.noreply.github.com",
+            "name": "Marcel Hansson",
+            "username": "Marcel-Ha"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "fedb3dbe4bc4930ddf926264569abbc44a9fe4eb",
+          "message": "Use zenodo archive for scouter download",
+          "timestamp": "2026-12-01T14:05:40+01:00",
+          "tree_id": "5a35240370cffe31fd15925812f39b8ad4651a1f",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/fedb3dbe4bc4930ddf926264569abbc44a9fe4eb"
+        },
+        "date": 1796139798293,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.6587,
+            "range": "37.6743",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 38.0477,
+            "range": "38.0665",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 7990.71,
+            "range": "8060.03",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3965.34,
+            "range": "4012.88",
             "unit": "ns"
           }
         ]
