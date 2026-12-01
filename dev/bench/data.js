@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796163127678,
+  "lastUpdate": 1796163965746,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -118123,6 +118123,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2612.91,
             "range": "2613.92",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "25b3d6eb1d13edd57525dc1417028d903991359e",
+          "message": "Add Otel-instrumented go SuT",
+          "timestamp": "2026-12-01T19:40:43+01:00",
+          "tree_id": "f378ab5991acbf26db9510dcfc5082b068ad8023",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/25b3d6eb1d13edd57525dc1417028d903991359e"
+        },
+        "date": 1796163965696,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.4127,
+            "range": "35.4137",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1131.06,
+            "range": "1131.39",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 1978.93,
+            "range": "1979.14",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1805.36,
+            "range": "1805.84",
             "unit": "ns"
           }
         ]
