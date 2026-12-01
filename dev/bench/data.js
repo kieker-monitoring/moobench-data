@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796133277844,
+  "lastUpdate": 1796133747940,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -227661,6 +227661,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3507.18,
             "range": "3632.74",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "188520764+Marcel-Ha@users.noreply.github.com",
+            "name": "Marcel Hansson",
+            "username": "Marcel-Ha"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "fedb3dbe4bc4930ddf926264569abbc44a9fe4eb",
+          "message": "Use zenodo archive for scouter download",
+          "timestamp": "2026-12-01T14:05:40+01:00",
+          "tree_id": "5a35240370cffe31fd15925812f39b8ad4651a1f",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/fedb3dbe4bc4930ddf926264569abbc44a9fe4eb"
+        },
+        "date": 1796133747870,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.716,
+            "range": "44.7161",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 141.299,
+            "range": "142.422",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3424.43,
+            "range": "3537.67",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3116.59,
+            "range": "3197.11",
             "unit": "ns"
           }
         ]
