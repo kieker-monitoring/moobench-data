@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796146256797,
+  "lastUpdate": 1796147407217,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -228237,6 +228237,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3841.18,
             "range": "3893.7",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "2a3ff8e061c607b32bea0c025b510dd41d494c82",
+          "message": "Add OpenTelemetry C# implementation",
+          "timestamp": "2026-12-01T17:20:02+01:00",
+          "tree_id": "21caa1f6869ed9b4abbd6a3e9221ba7794d1c3ab",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/2a3ff8e061c607b32bea0c025b510dd41d494c82"
+        },
+        "date": 1796147407171,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 28.321,
+            "range": "28.3938",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 77.337,
+            "range": "78.461",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3220.58,
+            "range": "3224.75",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3264.29,
+            "range": "3271.42",
             "unit": "ns"
           }
         ]
