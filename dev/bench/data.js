@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796131423608,
+  "lastUpdate": 1796131557510,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -62229,6 +62229,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 986.443,
             "range": "994.176",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "188520764+Marcel-Ha@users.noreply.github.com",
+            "name": "Marcel Hansson",
+            "username": "Marcel-Ha"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "038d9d3595642de0a6137555f58b030e37803db8",
+          "message": "Use zenodo archive for skywalking download",
+          "timestamp": "2026-12-01T13:37:34+01:00",
+          "tree_id": "79c6392a1dfe6b175d0cb54bf50d0a11a42cebc2",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/038d9d3595642de0a6137555f58b030e37803db8"
+        },
+        "date": 1796131557444,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7703,
+            "range": "44.7705",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.6584,
+            "range": "48.6592",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 471.498,
+            "range": "471.532",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 966.754,
+            "range": "967.466",
             "unit": "ns"
           }
         ]
