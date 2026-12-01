@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796161300822,
+  "lastUpdate": 1796161576259,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -228621,6 +228621,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3289.78,
             "range": "3385.22",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "8526ec2ec093fb62f95f64110781d967961f2d1d",
+          "message": "Store zipkin, jaeger and prometheus in tools/misc",
+          "timestamp": "2026-12-01T19:57:39+01:00",
+          "tree_id": "418c6ac9f3874f9fb5c10e5c209ceb6137e5e864",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/8526ec2ec093fb62f95f64110781d967961f2d1d"
+        },
+        "date": 1796161576199,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.9967,
+            "range": "38.0124",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 103.555,
+            "range": "104.636",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2869.45,
+            "range": "2907.02",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2905.2,
+            "range": "2936.11",
             "unit": "ns"
           }
         ]
