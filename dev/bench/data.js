@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796141414567,
+  "lastUpdate": 1796141889133,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -117691,6 +117691,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2632.83,
             "range": "2633.59",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "74a0c1d7f179c63a395b90cabc0ecf18a940d894",
+          "message": "First implementation of MooBench C#",
+          "timestamp": "2026-12-01T15:19:58+01:00",
+          "tree_id": "934a84a96953a8a28a99f4d6a933fadc664a922c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/74a0c1d7f179c63a395b90cabc0ecf18a940d894"
+        },
+        "date": 1796141889066,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.735,
+            "range": "44.7351",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1824.88,
+            "range": "1825.59",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2975.32,
+            "range": "2975.71",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2601.04,
+            "range": "2601.84",
             "unit": "ns"
           }
         ]
