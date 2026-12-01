@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796135083753,
+  "lastUpdate": 1796135319999,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -117547,6 +117547,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2612.09,
             "range": "2621.05",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "188520764+Marcel-Ha@users.noreply.github.com",
+            "name": "Marcel Hansson",
+            "username": "Marcel-Ha"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "fedb3dbe4bc4930ddf926264569abbc44a9fe4eb",
+          "message": "Use zenodo archive for scouter download",
+          "timestamp": "2026-12-01T14:05:40+01:00",
+          "tree_id": "5a35240370cffe31fd15925812f39b8ad4651a1f",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/fedb3dbe4bc4930ddf926264569abbc44a9fe4eb"
+        },
+        "date": 1796135319931,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 38.2566,
+            "range": "38.3225",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1621.88,
+            "range": "1622.6",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2787.04,
+            "range": "2787.79",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2446.06,
+            "range": "2446.89",
             "unit": "ns"
           }
         ]
