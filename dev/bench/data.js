@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796148327559,
+  "lastUpdate": 1796148542118,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -117883,6 +117883,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2601.04,
             "range": "2601.84",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "2a3ff8e061c607b32bea0c025b510dd41d494c82",
+          "message": "Add OpenTelemetry C# implementation",
+          "timestamp": "2026-12-01T17:20:02+01:00",
+          "tree_id": "21caa1f6869ed9b4abbd6a3e9221ba7794d1c3ab",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/2a3ff8e061c607b32bea0c025b510dd41d494c82"
+        },
+        "date": 1796148542075,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.6768,
+            "range": "35.729",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 950.6,
+            "range": "951.467",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 1770.85,
+            "range": "1774.19",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1576.09,
+            "range": "1578.27",
             "unit": "ns"
           }
         ]
