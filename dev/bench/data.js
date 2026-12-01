@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796161943603,
+  "lastUpdate": 1796162335146,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -318554,6 +318554,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 2807.89,
             "range": "2827.61",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "25b3d6eb1d13edd57525dc1417028d903991359e",
+          "message": "Add Otel-instrumented go SuT",
+          "timestamp": "2026-12-01T19:40:43+01:00",
+          "tree_id": "f378ab5991acbf26db9510dcfc5082b068ad8023",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/25b3d6eb1d13edd57525dc1417028d903991359e"
+        },
+        "date": 1796162335087,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.0324,
+            "range": "37.0324",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 38.1209,
+            "range": "38.1994",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 8069.49,
+            "range": "8100.82",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3843.89,
+            "range": "3865.37",
             "unit": "ns"
           }
         ]
