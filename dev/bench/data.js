@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796161576259,
+  "lastUpdate": 1796161943603,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -62613,6 +62613,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 954.936,
             "range": "956.311",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "c98efbace88547efabee28e578750e223ca0beab",
+          "message": "Add Otel go implementation",
+          "timestamp": "2026-12-01T19:44:37+01:00",
+          "tree_id": "f889a77475813cc7c58bf2144d928109d4f87a8e",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/c98efbace88547efabee28e578750e223ca0beab"
+        },
+        "date": 1796161943548,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1556,
+            "range": "37.1556",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 40.0614,
+            "range": "40.0625",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 386.337,
+            "range": "386.348",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 827.687,
+            "range": "828.576",
             "unit": "ns"
           }
         ]
