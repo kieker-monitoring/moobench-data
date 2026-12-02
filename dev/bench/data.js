@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796221312733,
+  "lastUpdate": 1796223150121,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -279810,6 +279810,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2102.36,
             "range": "2105.72",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "bfb9a9800f419c9c6b6feee8b7b302040cff84ec",
+          "message": "Extract to enable sha256 checking",
+          "timestamp": "2026-12-02T14:10:46+01:00",
+          "tree_id": "9850af8f6b560bb28c7b6aadc665b8154494b529",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/bfb9a9800f419c9c6b6feee8b7b302040cff84ec"
+        },
+        "date": 1796223150070,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1416,
+            "range": "37.1416",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 637.121,
+            "range": "638.435",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3709.11,
+            "range": "3710.65",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3867.43,
+            "range": "3868.85",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1601.09,
+            "range": "1601.81",
             "unit": "ns"
           }
         ]
