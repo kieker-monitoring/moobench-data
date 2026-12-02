@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796170139754,
+  "lastUpdate": 1796170703027,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -279420,6 +279420,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2045.74,
             "range": "2046.06",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "147b78ce15421d1bc692b913b06f5ed8a737ccfd",
+          "message": "Enable running of all languages of one framework",
+          "timestamp": "2026-12-01T19:58:05+01:00",
+          "tree_id": "123db7034ef40c7a7787e7c3417fc20a4f6250cd",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/147b78ce15421d1bc692b913b06f5ed8a737ccfd"
+        },
+        "date": 1796170702988,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 33.0319,
+            "range": "33.059",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 453.012,
+            "range": "494.397",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3087.18,
+            "range": "3089.13",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3079.23,
+            "range": "3082.66",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1127.71,
+            "range": "1128.79",
             "unit": "ns"
           }
         ]
