@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796324328857,
+  "lastUpdate": 1796326916775,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -63185,6 +63185,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 931.781,
             "range": "933.21",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "a37381f152b0c6d31c3ca21d20227bb2190facc6",
+          "message": "Merge branch 'main' into 80-create-moobench-for-kieker-lang-pack-c",
+          "timestamp": "2026-12-03T19:49:09+01:00",
+          "tree_id": "6e302710bd3cbbe1d795f5bb064f826c5f1b6e3b",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/a37381f152b0c6d31c3ca21d20227bb2190facc6"
+        },
+        "date": 1796326916734,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 33.2824,
+            "range": "33.3208",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 36.2715,
+            "range": "36.3046",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 337.386,
+            "range": "337.693",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 844.151,
+            "range": "844.537",
             "unit": "ns"
           }
         ]
