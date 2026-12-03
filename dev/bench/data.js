@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796335847672,
+  "lastUpdate": 1796336004472,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -119699,6 +119699,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1799.55,
             "range": "1800.11",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "f76aa8bfcc252340bf49ab4393c68343354a1219",
+          "message": "Fix receiver stop",
+          "timestamp": "2026-12-03T20:27:06+01:00",
+          "tree_id": "500327ca9016e063c06ddf21bb46faf0396ef474",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f76aa8bfcc252340bf49ab4393c68343354a1219"
+        },
+        "date": 1796336004423,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.566,
+            "range": "35.5713",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1130.7,
+            "range": "1131",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 1955.01,
+            "range": "1955.02",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1786.14,
+            "range": "1786.65",
             "unit": "ns"
           }
         ]
