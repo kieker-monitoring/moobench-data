@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796327851094,
+  "lastUpdate": 1796328043938,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -119363,6 +119363,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1840.28,
             "range": "1841.28",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "a37381f152b0c6d31c3ca21d20227bb2190facc6",
+          "message": "Merge branch 'main' into 80-create-moobench-for-kieker-lang-pack-c",
+          "timestamp": "2026-12-03T19:49:09+01:00",
+          "tree_id": "6e302710bd3cbbe1d795f5bb064f826c5f1b6e3b",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/a37381f152b0c6d31c3ca21d20227bb2190facc6"
+        },
+        "date": 1796328043890,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1309,
+            "range": "37.131",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1259.32,
+            "range": "1259.75",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2008.44,
+            "range": "2009",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1819.42,
+            "range": "1819.96",
             "unit": "ns"
           }
         ]
