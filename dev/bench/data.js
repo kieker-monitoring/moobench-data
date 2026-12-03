@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796312612417,
+  "lastUpdate": 1796313524500,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -320892,6 +320892,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 5453.02,
             "range": "5523.24",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "67c1af4a606f082de78ce23ad3c57b784000f6e9",
+          "message": "Update to Jaeger 2.22 and OTLP for OpenTelemetry-java",
+          "timestamp": "2026-12-03T14:22:46+01:00",
+          "tree_id": "e1e848aade353fcc84d6cbe42ae71f06b7d6dd80",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/67c1af4a606f082de78ce23ad3c57b784000f6e9"
+        },
+        "date": 1796313524442,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2179,
+            "range": "37.2219",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 39.2034,
+            "range": "39.3511",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 7691.34,
+            "range": "7715.53",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3832.18,
+            "range": "3851.18",
             "unit": "ns"
           }
         ]
