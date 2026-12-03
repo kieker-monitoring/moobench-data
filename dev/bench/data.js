@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796315361892,
+  "lastUpdate": 1796315523963,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -230145,6 +230145,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 2805.19,
             "range": "2827.68",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "08f6d4307d7b248821e9c399d2e71fca024d60a2",
+          "message": "Support OpenTelemetry-PHP",
+          "timestamp": "2026-12-03T16:32:01+01:00",
+          "tree_id": "b298898410cc30cd993c2b5a445348d47b7ef070",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/08f6d4307d7b248821e9c399d2e71fca024d60a2"
+        },
+        "date": 1796315523892,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7453,
+            "range": "44.7454",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 147.08,
+            "range": "147.218",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3422.62,
+            "range": "3533.8",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3680.24,
+            "range": "3753.8",
             "unit": "ns"
           }
         ]
