@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796335403936,
+  "lastUpdate": 1796335755075,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -282274,6 +282274,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1895.46,
             "range": "1895.85",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "893b2e68a4870dec0a5e0f4e8d110fb72821bf5d",
+          "message": "Fix typo: receiver",
+          "timestamp": "2026-12-03T20:02:53+01:00",
+          "tree_id": "d2ab22f2f0949f2356e8ddf3ab2faad3cc5d9db1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/893b2e68a4870dec0a5e0f4e8d110fb72821bf5d"
+        },
+        "date": 1796335755012,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1661,
+            "range": "37.1662",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 526.974,
+            "range": "631.36",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3674.75,
+            "range": "3676.74",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3810.34,
+            "range": "3811.39",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1589.05,
+            "range": "1589.58",
             "unit": "ns"
           }
         ]
