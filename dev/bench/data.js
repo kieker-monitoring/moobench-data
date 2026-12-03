@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796326916775,
+  "lastUpdate": 1796327078240,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -321684,6 +321684,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3775.13,
             "range": "3794.69",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "e91f1d03c23ae82e669c0fc239ddbfb34061307f",
+          "message": "Update to gradlew 9.9.3",
+          "timestamp": "2026-12-03T18:08:46+01:00",
+          "tree_id": "71f56f594b075203eb78c4d10c7d3d20ff7f5be1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/e91f1d03c23ae82e669c0fc239ddbfb34061307f"
+        },
+        "date": 1796327078182,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1,
+            "range": "37.1006",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 38.2869,
+            "range": "38.3266",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 8175.51,
+            "range": "8201.24",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3548.18,
+            "range": "3581.5",
             "unit": "ns"
           }
         ]
