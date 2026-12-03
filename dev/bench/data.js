@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796321171997,
+  "lastUpdate": 1796321306500,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -63137,6 +63137,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1010.09,
             "range": "1017.72",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "b780d76415028ca9f929d7d6f09f86b1afeaac25",
+          "message": "Add Jaeger to the default configurations",
+          "timestamp": "2026-12-03T18:12:37+01:00",
+          "tree_id": "e9d9f488eff97d80b9dfb7a1c4eb7e02c1a873c2",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/b780d76415028ca9f929d7d6f09f86b1afeaac25"
+        },
+        "date": 1796321306431,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7273,
+            "range": "44.7273",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.5838,
+            "range": "48.5842",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 475.077,
+            "range": "475.164",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 931.781,
+            "range": "933.21",
             "unit": "ns"
           }
         ]
