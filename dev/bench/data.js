@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796320632302,
+  "lastUpdate": 1796321011416,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -230241,6 +230241,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3680.24,
             "range": "3753.8",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "e91f1d03c23ae82e669c0fc239ddbfb34061307f",
+          "message": "Update to gradlew 9.9.3",
+          "timestamp": "2026-12-03T18:08:46+01:00",
+          "tree_id": "71f56f594b075203eb78c4d10c7d3d20ff7f5be1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/e91f1d03c23ae82e669c0fc239ddbfb34061307f"
+        },
+        "date": 1796321011360,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1578,
+            "range": "37.1579",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 104.49,
+            "range": "105.721",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2923.51,
+            "range": "2925.31",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2887.49,
+            "range": "2890.66",
             "unit": "ns"
           }
         ]
