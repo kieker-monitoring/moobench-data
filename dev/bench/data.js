@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796332843605,
+  "lastUpdate": 1796334520752,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -322374,6 +322374,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3548.18,
             "range": "3581.5",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "a37381f152b0c6d31c3ca21d20227bb2190facc6",
+          "message": "Merge branch 'main' into 80-create-moobench-for-kieker-lang-pack-c",
+          "timestamp": "2026-12-03T19:49:09+01:00",
+          "tree_id": "6e302710bd3cbbe1d795f5bb064f826c5f1b6e3b",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/a37381f152b0c6d31c3ca21d20227bb2190facc6"
+        },
+        "date": 1796334520693,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.6321,
+            "range": "37.6415",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 39.6071,
+            "range": "39.9208",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 8645.5,
+            "range": "8658.24",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3994.36,
+            "range": "4013.02",
             "unit": "ns"
           }
         ]
