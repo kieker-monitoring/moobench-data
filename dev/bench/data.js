@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796299093865,
+  "lastUpdate": 1796306947321,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -62993,6 +62993,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 962.263,
             "range": "962.84",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "67c1af4a606f082de78ce23ad3c57b784000f6e9",
+          "message": "Update to Jaeger 2.22 and OTLP for OpenTelemetry-java",
+          "timestamp": "2026-12-03T14:22:46+01:00",
+          "tree_id": "e1e848aade353fcc84d6cbe42ae71f06b7d6dd80",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/67c1af4a606f082de78ce23ad3c57b784000f6e9"
+        },
+        "date": 1796306947267,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1774,
+            "range": "37.1776",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 40.6931,
+            "range": "40.7444",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 385.199,
+            "range": "385.221",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 794.54,
+            "range": "795.23",
             "unit": "ns"
           }
         ]
