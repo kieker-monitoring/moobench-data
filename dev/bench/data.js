@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796336058110,
+  "lastUpdate": 1796336285879,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -119747,6 +119747,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1786.14,
             "range": "1786.65",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "8c59facba487ac82d6a8e5b62f57f74da51cc615",
+          "message": "Avoid duplicated cloning of Kieker",
+          "timestamp": "2026-12-03T20:14:32+01:00",
+          "tree_id": "1e05359a816342808b8f8bbc9a98f7d061830b6a",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/8c59facba487ac82d6a8e5b62f57f74da51cc615"
+        },
+        "date": 1796336285820,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.928,
+            "range": "35.9382",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1545.86,
+            "range": "1547.68",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2637.49,
+            "range": "2638.1",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2334.24,
+            "range": "2334.44",
             "unit": "ns"
           }
         ]
