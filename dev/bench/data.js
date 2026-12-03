@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796315523963,
+  "lastUpdate": 1796315665346,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -119075,6 +119075,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2588.59,
             "range": "2590.27",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "08f6d4307d7b248821e9c399d2e71fca024d60a2",
+          "message": "Support OpenTelemetry-PHP",
+          "timestamp": "2026-12-03T16:32:01+01:00",
+          "tree_id": "b298898410cc30cd993c2b5a445348d47b7ef070",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/08f6d4307d7b248821e9c399d2e71fca024d60a2"
+        },
+        "date": 1796315665283,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2346,
+            "range": "37.235",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1241.85,
+            "range": "1242",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2016.02,
+            "range": "2016.77",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1825.86,
+            "range": "1826.38",
             "unit": "ns"
           }
         ]
