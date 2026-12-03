@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796313524500,
+  "lastUpdate": 1796314810216,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -360389,6 +360389,66 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 10578,
             "range": "10582.5",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "08f6d4307d7b248821e9c399d2e71fca024d60a2",
+          "message": "Support OpenTelemetry-PHP",
+          "timestamp": "2026-12-03T16:32:01+01:00",
+          "tree_id": "b298898410cc30cd993c2b5a445348d47b7ef070",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/08f6d4307d7b248821e9c399d2e71fca024d60a2"
+        },
+        "date": 1796314810153,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 39.3659,
+            "range": "39.366",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 452.702,
+            "range": "452.828",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 51.831,
+            "range": "51.8437",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 1752.53,
+            "range": "1752.66",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 353.872,
+            "range": "353.972",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 8338.17,
+            "range": "8339.03",
             "unit": "ns"
           }
         ]
