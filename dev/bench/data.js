@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796396702010,
+  "lastUpdate": 1796397871379,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -63615,6 +63615,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1056.31,
             "range": "1056.64",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "187762fdbcd79bdaf68a999cef672dd3a962311f",
+          "message": "Add correctness check for PHP and cpp",
+          "timestamp": "2026-12-04T15:40:22+01:00",
+          "tree_id": "daefcb2dcdb012a51166cab20ed85a60f7c6d891",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/187762fdbcd79bdaf68a999cef672dd3a962311f"
+        },
+        "date": 1796397871339,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 33.7772,
+            "range": "33.7993",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 35.9292,
+            "range": "35.941",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 336.962,
+            "range": "337.196",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 871.497,
+            "range": "872.416",
             "unit": "ns"
           }
         ]
