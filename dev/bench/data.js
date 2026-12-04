@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796398753784,
+  "lastUpdate": 1796399090233,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -120367,6 +120367,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2605.91,
             "range": "2606.47",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "187762fdbcd79bdaf68a999cef672dd3a962311f",
+          "message": "Add correctness check for PHP and cpp",
+          "timestamp": "2026-12-04T15:40:22+01:00",
+          "tree_id": "daefcb2dcdb012a51166cab20ed85a60f7c6d891",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/187762fdbcd79bdaf68a999cef672dd3a962311f"
+        },
+        "date": 1796399090175,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2121,
+            "range": "37.2122",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1251.21,
+            "range": "1252.73",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2009.77,
+            "range": "2010.37",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1804.12,
+            "range": "1804.38",
             "unit": "ns"
           }
         ]
