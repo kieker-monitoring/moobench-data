@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796395424580,
+  "lastUpdate": 1796395704452,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -231819,6 +231819,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3328.73,
             "range": "3453.43",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "e0267f62c9cf48ce5f5c7475367017b4ca5f248e",
+          "message": "Avoid queue full warning",
+          "timestamp": "2026-12-04T14:54:30+01:00",
+          "tree_id": "d92c102388750f0a31af5e76b3558536fdf794b6",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/e0267f62c9cf48ce5f5c7475367017b4ca5f248e"
+        },
+        "date": 1796395704398,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.3138,
+            "range": "37.316",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 101.956,
+            "range": "103.362",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2952.15,
+            "range": "2987.83",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2959.43,
+            "range": "2978.06",
             "unit": "ns"
           }
         ]
