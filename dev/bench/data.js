@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796389998601,
+  "lastUpdate": 1796394209488,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -323888,6 +323888,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 5074.53,
             "range": "5105.39",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "82eeabbe9fa8e3bc8067c77094b4476371d0b061",
+          "message": "First OpenTelemetry cpp draft",
+          "timestamp": "2026-12-04T12:31:44+01:00",
+          "tree_id": "8d1ab1e7217260fbb128cf0e02b06b03401d4b9c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/82eeabbe9fa8e3bc8067c77094b4476371d0b061"
+        },
+        "date": 1796394209417,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 29.7795,
+            "range": "29.8816",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 32.3548,
+            "range": "32.974",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 9675.23,
+            "range": "9701.49",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 4670.44,
+            "range": "4723.51",
             "unit": "ns"
           }
         ]
