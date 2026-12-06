@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796558378265,
+  "lastUpdate": 1796558677958,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -63853,6 +63853,52 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 977.687,
             "range": "978.492",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "536a80c5a4380fa4887286ddd79db48571bcf7ea",
+          "message": "Update logback-classic to 1.6.8",
+          "timestamp": "2026-12-04T15:15:32Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/536a80c5a4380fa4887286ddd79db48571bcf7ea"
+        },
+        "date": 1796558677909,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2577,
+            "range": "37.2656",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 43.7723,
+            "range": "43.7855",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 500.827,
+            "range": "500.839",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 1570.33,
+            "range": "1571.26",
             "unit": "ns"
           }
         ]
