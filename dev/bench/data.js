@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796479904854,
+  "lastUpdate": 1796558378265,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -120747,6 +120747,52 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1810.8,
             "range": "1811.48",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "536a80c5a4380fa4887286ddd79db48571bcf7ea",
+          "message": "Update logback-classic to 1.6.8",
+          "timestamp": "2026-12-04T15:15:32Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/536a80c5a4380fa4887286ddd79db48571bcf7ea"
+        },
+        "date": 1796558378231,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 33.4353,
+            "range": "33.4587",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 893.99,
+            "range": "894.866",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 1661.83,
+            "range": "1670.74",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1463.57,
+            "range": "1464.86",
             "unit": "ns"
           }
         ]
