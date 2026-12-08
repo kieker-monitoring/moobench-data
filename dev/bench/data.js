@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796750701998,
+  "lastUpdate": 1796755160593,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -326362,6 +326362,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 2858.82,
             "range": "2918.02",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "9b9237cbb064adf991dbafffe08acad5e553eeb5",
+          "message": "Asure that zipkin and jaeger have not been started before",
+          "timestamp": "2026-12-08T16:42:49+01:00",
+          "tree_id": "6bb5d9203a25736deb8e499b87141b50f60f1e7a",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/9b9237cbb064adf991dbafffe08acad5e553eeb5"
+        },
+        "date": 1796755160526,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 30.4221,
+            "range": "30.4991",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 31.3159,
+            "range": "31.4108",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 9396.87,
+            "range": "9487.42",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 4548.69,
+            "range": "4634.06",
             "unit": "ns"
           }
         ]
