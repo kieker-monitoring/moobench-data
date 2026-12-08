@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796755160593,
+  "lastUpdate": 1796757735523,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -64039,6 +64039,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1579.5,
             "range": "1581.47",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "9e830ae3751ef7e83855127d081fc802543a7ea8",
+          "message": "Update to opentelemetry-exporter-zipkin-json, to use the latest version\nof the zipkin exporter",
+          "timestamp": "2026-12-08T19:33:17+01:00",
+          "tree_id": "0a3809359f6693955a7dbbe77959085416a85bb3",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/9e830ae3751ef7e83855127d081fc802543a7ea8"
+        },
+        "date": 1796757735452,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7354,
+            "range": "44.7355",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.8043,
+            "range": "48.8088",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 473.302,
+            "range": "473.362",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 952.104,
+            "range": "952.765",
             "unit": "ns"
           }
         ]
