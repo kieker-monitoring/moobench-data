@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796757735523,
+  "lastUpdate": 1796757775119,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -64087,6 +64087,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 952.104,
             "range": "952.765",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "c4e37900e5402bb69d1669f25ca3e14e1734d28d",
+          "message": "Also add otlp span exporter",
+          "timestamp": "2026-12-08T19:36:46+01:00",
+          "tree_id": "865e1b4ab54e025de93f232d50b8fe7caec01dd1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/c4e37900e5402bb69d1669f25ca3e14e1734d28d"
+        },
+        "date": 1796757775069,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.7132,
+            "range": "35.7189",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 41.4038,
+            "range": "41.428",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 455.583,
+            "range": "455.615",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 1465.85,
+            "range": "1467.73",
             "unit": "ns"
           }
         ]
