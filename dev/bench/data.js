@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796759740477,
+  "lastUpdate": 1796759898515,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -233665,6 +233665,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 2946.36,
             "range": "2948.65",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "154c02f6103673d0186bea9da7f71da21c75167d",
+          "message": "Also use otlp exporter for python",
+          "timestamp": "2026-12-08T19:39:14+01:00",
+          "tree_id": "64dac9d879a25a535ad517dfbd1943085ffd1042",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/154c02f6103673d0186bea9da7f71da21c75167d"
+        },
+        "date": 1796759898474,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.5981,
+            "range": "34.6167",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 69.1867,
+            "range": "69.5931",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2782.7,
+            "range": "2784",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2821.38,
+            "range": "2822.4",
             "unit": "ns"
           }
         ]
