@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796741687159,
+  "lastUpdate": 1796744613058,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -285108,6 +285108,58 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2075.74,
             "range": "2077.38",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "9b9237cbb064adf991dbafffe08acad5e553eeb5",
+          "message": "Asure that zipkin and jaeger have not been started before",
+          "timestamp": "2026-12-08T15:42:49Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/9b9237cbb064adf991dbafffe08acad5e553eeb5"
+        },
+        "date": 1796744612996,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7662,
+            "range": "44.7665",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 826.861,
+            "range": "828.052",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 5069.38,
+            "range": "5070.39",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 5404.56,
+            "range": "5406.32",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2071.5,
+            "range": "2074.34",
             "unit": "ns"
           }
         ]
