@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796744613058,
+  "lastUpdate": 1796745722229,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -358834,6 +358834,70 @@ window.BENCHMARK_DATA = {
             "name": "Binary TCP - B",
             "value": 43254.9,
             "range": "43268.6",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "9b9237cbb064adf991dbafffe08acad5e553eeb5",
+          "message": "Asure that zipkin and jaeger have not been started before",
+          "timestamp": "2026-12-08T15:42:49Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/9b9237cbb064adf991dbafffe08acad5e553eeb5"
+        },
+        "date": 1796745722177,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 250.785,
+            "range": "250.813",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe - A",
+            "value": 618.878,
+            "range": "619.066",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe - B",
+            "value": 624.48,
+            "range": "624.553",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging - A",
+            "value": 19996.1,
+            "range": "20003.2",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging - B",
+            "value": 5532.13,
+            "range": "5532.59",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary TCP - A",
+            "value": 68579.6,
+            "range": "68696.6",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary TCP - B",
+            "value": 42737.1,
+            "range": "42746.9",
             "unit": "ns"
           }
         ]
