@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796764450657,
+  "lastUpdate": 1796764497474,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -359786,6 +359786,72 @@ window.BENCHMARK_DATA = {
             "name": "Binary TCP - B",
             "value": 42737.1,
             "range": "42746.9",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "9e830ae3751ef7e83855127d081fc802543a7ea8",
+          "message": "Update to opentelemetry-exporter-zipkin-json, to use the latest version\nof the zipkin exporter",
+          "timestamp": "2026-12-08T19:33:17+01:00",
+          "tree_id": "0a3809359f6693955a7dbbe77959085416a85bb3",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/9e830ae3751ef7e83855127d081fc802543a7ea8"
+        },
+        "date": 1796764497401,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 329.298,
+            "range": "329.324",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe - A",
+            "value": 808.699,
+            "range": "808.971",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe - B",
+            "value": 811.518,
+            "range": "811.64",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging - A",
+            "value": 25764.1,
+            "range": "25765.6",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging - B",
+            "value": 7240.01,
+            "range": "7240.37",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary TCP - A",
+            "value": 88326.1,
+            "range": "88349.4",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary TCP - B",
+            "value": 55906.2,
+            "range": "55915",
             "unit": "ns"
           }
         ]
