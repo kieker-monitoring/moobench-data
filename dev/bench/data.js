@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796758303105,
+  "lastUpdate": 1796758571718,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -368267,6 +368267,66 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 10832.9,
             "range": "10834.4",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "9e830ae3751ef7e83855127d081fc802543a7ea8",
+          "message": "Update to opentelemetry-exporter-zipkin-json, to use the latest version\nof the zipkin exporter",
+          "timestamp": "2026-12-08T19:33:17+01:00",
+          "tree_id": "0a3809359f6693955a7dbbe77959085416a85bb3",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/9e830ae3751ef7e83855127d081fc802543a7ea8"
+        },
+        "date": 1796758571653,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 36.0794,
+            "range": "36.1145",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 479.836,
+            "range": "479.913",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 52.3461,
+            "range": "52.3675",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 2205.07,
+            "range": "2205.58",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 599.13,
+            "range": "599.98",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 11526.8,
+            "range": "11527.9",
             "unit": "ns"
           }
         ]
