@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796759898515,
+  "lastUpdate": 1796760835423,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -285742,6 +285742,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1612.06,
             "range": "1613.78",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "9e830ae3751ef7e83855127d081fc802543a7ea8",
+          "message": "Update to opentelemetry-exporter-zipkin-json, to use the latest version\nof the zipkin exporter",
+          "timestamp": "2026-12-08T19:33:17+01:00",
+          "tree_id": "0a3809359f6693955a7dbbe77959085416a85bb3",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/9e830ae3751ef7e83855127d081fc802543a7ea8"
+        },
+        "date": 1796760835378,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.5761,
+            "range": "35.5764",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 563.845,
+            "range": "564.171",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3180.01,
+            "range": "3180.13",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3241.19,
+            "range": "3241.78",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1481.44,
+            "range": "1481.85",
             "unit": "ns"
           }
         ]
