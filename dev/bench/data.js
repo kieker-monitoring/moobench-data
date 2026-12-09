@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796832404827,
+  "lastUpdate": 1796832601052,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -121551,6 +121551,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1823.82,
             "range": "1825.06",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "0d28b7e91f3739163282d4bf3560b52e490b78cb",
+          "message": "Update to Jaeger 2.23.0",
+          "timestamp": "2026-12-09T16:08:00+01:00",
+          "tree_id": "d92e6b5ca2d4c43321ffa5a57a8c7a13f23a44f9",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/0d28b7e91f3739163282d4bf3560b52e490b78cb"
+        },
+        "date": 1796832601004,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.0621,
+            "range": "35.0769",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 936.445,
+            "range": "938.506",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 1715.52,
+            "range": "1717.8",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1524.07,
+            "range": "1525.36",
             "unit": "ns"
           }
         ]
