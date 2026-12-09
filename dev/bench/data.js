@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796835161317,
+  "lastUpdate": 1796835216247,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -286294,6 +286294,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2057.67,
             "range": "2058.21",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "c335f7a332eb6bcdce6abe16c984a7c67ba36341",
+          "message": "Update actions/setup-java to v6",
+          "timestamp": "2026-12-09T16:07:27+01:00",
+          "tree_id": "2377e353850954ebb57c648c2c731ea19c21e94e",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/c335f7a332eb6bcdce6abe16c984a7c67ba36341"
+        },
+        "date": 1796835216176,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.8427,
+            "range": "44.8457",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 816.585,
+            "range": "817.568",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 5056.39,
+            "range": "5056.98",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 5361.28,
+            "range": "5363.33",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2071.92,
+            "range": "2072.72",
             "unit": "ns"
           }
         ]
