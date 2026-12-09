@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796838205129,
+  "lastUpdate": 1796838666527,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -234239,6 +234239,52 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 2888.22,
             "range": "2892.23",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "441cf4ad7f8faec41b64b7472847f5e9579e87bd",
+          "message": "Test result creation for go as well",
+          "timestamp": "2026-12-09T17:39:33Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/441cf4ad7f8faec41b64b7472847f5e9579e87bd"
+        },
+        "date": 1796838666469,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.9616,
+            "range": "44.9636",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 136.906,
+            "range": "137.983",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3327.08,
+            "range": "3428.17",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3446.93,
+            "range": "3597.3",
             "unit": "ns"
           }
         ]
