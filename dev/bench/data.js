@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796836000699,
+  "lastUpdate": 1796836264775,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -64327,6 +64327,52 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 863.803,
             "range": "864.837",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "93659e3cce59c83f6a893d6d8540ef71ea9f16c0",
+          "message": "Update to OpenTelemetry cpp 1.30.0",
+          "timestamp": "2026-12-09T17:09:55Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/93659e3cce59c83f6a893d6d8540ef71ea9f16c0"
+        },
+        "date": 1796836264718,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.785,
+            "range": "44.7856",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.584,
+            "range": "48.5843",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 472.47,
+            "range": "472.536",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 978.234,
+            "range": "980.174",
             "unit": "ns"
           }
         ]
