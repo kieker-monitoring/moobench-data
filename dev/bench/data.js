@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796840415893,
+  "lastUpdate": 1796840500144,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -64421,6 +64421,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1448.55,
             "range": "1450.36",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "dfbb24bff0402e784ffa393277fa3b2337e90e2d",
+          "message": "Update to elastic apm 1.57.2",
+          "timestamp": "2026-12-09T18:10:56+01:00",
+          "tree_id": "3dcbe5c5bdff44a16dd4449643c02cfb2f02e693",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/dfbb24bff0402e784ffa393277fa3b2337e90e2d"
+        },
+        "date": 1796840500093,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.7597,
+            "range": "35.7891",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 41.0419,
+            "range": "41.0642",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 451.803,
+            "range": "451.853",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 1456.99,
+            "range": "1460.52",
             "unit": "ns"
           }
         ]
