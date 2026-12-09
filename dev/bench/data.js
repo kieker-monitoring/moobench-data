@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796841196550,
+  "lastUpdate": 1796841345911,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -328226,6 +328226,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3605.34,
             "range": "3651.65",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "fc1545a590566d31db14e2ea6846e737ce24ac62",
+          "message": "Update to inspectIT 2.7.1",
+          "timestamp": "2026-12-09T16:09:02+01:00",
+          "tree_id": "5fb21e4cd9685fd38d978178b5e93bf5e9dc1385",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/fc1545a590566d31db14e2ea6846e737ce24ac62"
+        },
+        "date": 1796841345851,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.0971,
+            "range": "37.0984",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 37.8552,
+            "range": "37.872",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 7915.41,
+            "range": "7980.5",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3585.84,
+            "range": "3614.82",
             "unit": "ns"
           }
         ]
