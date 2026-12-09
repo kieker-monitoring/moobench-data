@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796835508480,
+  "lastUpdate": 1796835701587,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -360392,6 +360392,72 @@ window.BENCHMARK_DATA = {
             "name": "Binary TCP - B",
             "value": 55906.2,
             "range": "55915",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "184a1f3a59025aba4332878d1cce82a8fef34a94",
+          "message": "Update to actions/checkout@v7",
+          "timestamp": "2026-12-09T16:06:11+01:00",
+          "tree_id": "2d1ea4d9726852be0ad80190365f3fa4a9e53f25",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/184a1f3a59025aba4332878d1cce82a8fef34a94"
+        },
+        "date": 1796835701545,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 185.583,
+            "range": "185.734",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe - A",
+            "value": 437.84,
+            "range": "438.113",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe - B",
+            "value": 438.151,
+            "range": "438.436",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging - A",
+            "value": 14526.7,
+            "range": "14533.7",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging - B",
+            "value": 3911.49,
+            "range": "3912.39",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary TCP - A",
+            "value": 54669.9,
+            "range": "54696",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary TCP - B",
+            "value": 39728.2,
+            "range": "39731.2",
             "unit": "ns"
           }
         ]
