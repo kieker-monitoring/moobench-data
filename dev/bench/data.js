@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796839512297,
+  "lastUpdate": 1796840085290,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -121883,6 +121883,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2107.45,
             "range": "2108.84",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "93659e3cce59c83f6a893d6d8540ef71ea9f16c0",
+          "message": "Update to OpenTelemetry cpp 1.30.0",
+          "timestamp": "2026-12-09T18:09:55+01:00",
+          "tree_id": "5f31767e24af3aad2aa814ef9d9c1665720e542e",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/93659e3cce59c83f6a893d6d8540ef71ea9f16c0"
+        },
+        "date": 1796840085232,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.6844,
+            "range": "35.6871",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1141.22,
+            "range": "1141.67",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 1984.95,
+            "range": "1985.14",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1796.38,
+            "range": "1796.75",
             "unit": "ns"
           }
         ]
