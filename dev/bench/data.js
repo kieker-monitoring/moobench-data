@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796835286138,
+  "lastUpdate": 1796835508480,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -121695,6 +121695,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2367.4,
             "range": "2367.97",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "fc1545a590566d31db14e2ea6846e737ce24ac62",
+          "message": "Update to inspectIT 2.7.1",
+          "timestamp": "2026-12-09T16:09:02+01:00",
+          "tree_id": "5fb21e4cd9685fd38d978178b5e93bf5e9dc1385",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/fc1545a590566d31db14e2ea6846e737ce24ac62"
+        },
+        "date": 1796835508431,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 28.0703,
+            "range": "28.1349",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1264.79,
+            "range": "1267.29",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2010.43,
+            "range": "2012.19",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1841.25,
+            "range": "1843.01",
             "unit": "ns"
           }
         ]
