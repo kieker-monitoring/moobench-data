@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796842037099,
+  "lastUpdate": 1796842436803,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -328274,6 +328274,52 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3585.84,
             "range": "3614.82",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "441cf4ad7f8faec41b64b7472847f5e9579e87bd",
+          "message": "Test result creation for go as well",
+          "timestamp": "2026-12-09T17:39:33Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/441cf4ad7f8faec41b64b7472847f5e9579e87bd"
+        },
+        "date": 1796842436757,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.0812,
+            "range": "37.0813",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 38.2689,
+            "range": "38.294",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 7834.53,
+            "range": "7845.56",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3694.79,
+            "range": "3734.96",
             "unit": "ns"
           }
         ]
