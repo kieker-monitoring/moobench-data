@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796837888064,
+  "lastUpdate": 1796838205129,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -234191,6 +234191,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3513.7,
             "range": "3514.42",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "fc1545a590566d31db14e2ea6846e737ce24ac62",
+          "message": "Update to inspectIT 2.7.1",
+          "timestamp": "2026-12-09T16:09:02+01:00",
+          "tree_id": "5fb21e4cd9685fd38d978178b5e93bf5e9dc1385",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/fc1545a590566d31db14e2ea6846e737ce24ac62"
+        },
+        "date": 1796838205073,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1928,
+            "range": "37.1931",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 101.404,
+            "range": "102.337",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2802.41,
+            "range": "2808.88",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2888.22,
+            "range": "2892.23",
             "unit": "ns"
           }
         ]
