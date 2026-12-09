@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796841128662,
+  "lastUpdate": 1796841196550,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -234475,6 +234475,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3446.93,
             "range": "3597.3",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "93659e3cce59c83f6a893d6d8540ef71ea9f16c0",
+          "message": "Update to OpenTelemetry cpp 1.30.0",
+          "timestamp": "2026-12-09T18:09:55+01:00",
+          "tree_id": "5f31767e24af3aad2aa814ef9d9c1665720e542e",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/93659e3cce59c83f6a893d6d8540ef71ea9f16c0"
+        },
+        "date": 1796841196477,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 47.9058,
+            "range": "47.9058",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 149.912,
+            "range": "149.988",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3052.68,
+            "range": "3119.3",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3323.32,
+            "range": "3438.34",
             "unit": "ns"
           }
         ]
