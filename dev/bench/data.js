@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796843220925,
+  "lastUpdate": 1796844187227,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -234571,6 +234571,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3323.32,
             "range": "3438.34",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "dfbb24bff0402e784ffa393277fa3b2337e90e2d",
+          "message": "Update to elastic apm 1.57.2",
+          "timestamp": "2026-12-09T18:10:56+01:00",
+          "tree_id": "3dcbe5c5bdff44a16dd4449643c02cfb2f02e693",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/dfbb24bff0402e784ffa393277fa3b2337e90e2d"
+        },
+        "date": 1796844187178,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.6502,
+            "range": "35.6841",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 98.4562,
+            "range": "99.1283",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3545.26,
+            "range": "3546.04",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3507.22,
+            "range": "3508.1",
             "unit": "ns"
           }
         ]
