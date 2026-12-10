@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796928485338,
+  "lastUpdate": 1796931386225,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -287770,6 +287770,58 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1154.71,
             "range": "1155.14",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "14fcd897ad4a440c30156215bb738ac627aaaf45",
+          "message": "Add C# to GH unit tests",
+          "timestamp": "2026-12-10T15:56:40Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/14fcd897ad4a440c30156215bb738ac627aaaf45"
+        },
+        "date": 1796931386169,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7618,
+            "range": "44.762",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 836.864,
+            "range": "837.235",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 5047.35,
+            "range": "5048.68",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 5333.06,
+            "range": "5334.17",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2025.25,
+            "range": "2026.23",
             "unit": "ns"
           }
         ]
