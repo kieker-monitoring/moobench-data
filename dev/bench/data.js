@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796921312229,
+  "lastUpdate": 1796921469806,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -234811,6 +234811,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3554.67,
             "range": "3691.62",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "14fcd897ad4a440c30156215bb738ac627aaaf45",
+          "message": "Add C# to GH unit tests",
+          "timestamp": "2026-12-10T16:56:40+01:00",
+          "tree_id": "10bf9a062fc33647e52f5a063de4456e33471221",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/14fcd897ad4a440c30156215bb738ac627aaaf45"
+        },
+        "date": 1796921469748,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.3117,
+            "range": "37.3147",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 103.154,
+            "range": "104.281",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2773.47,
+            "range": "2799.63",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2686.58,
+            "range": "2706.17",
             "unit": "ns"
           }
         ]
