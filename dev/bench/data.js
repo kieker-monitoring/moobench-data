@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796920802511,
+  "lastUpdate": 1796920917302,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -64469,6 +64469,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1456.99,
             "range": "1460.52",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "828d14118e07548fbcf5c33da650ed7cd5f6e6c6",
+          "message": "Add C# unit test",
+          "timestamp": "2026-12-10T16:55:52+01:00",
+          "tree_id": "db085bb91c8f26a294852654a3a4d7556c497d30",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/828d14118e07548fbcf5c33da650ed7cd5f6e6c6"
+        },
+        "date": 1796920917243,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.3588,
+            "range": "37.3655",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 39.9876,
+            "range": "39.9877",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 385.158,
+            "range": "385.179",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 822.861,
+            "range": "823.365",
             "unit": "ns"
           }
         ]
