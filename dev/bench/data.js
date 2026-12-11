@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797026023086,
+  "lastUpdate": 1797026559702,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -331166,6 +331166,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 4400.37,
             "range": "4419.26",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "61f6355bfa92fd31015983b0052dd720bcbbdf8a",
+          "message": "Extend README for OTel",
+          "timestamp": "2026-12-11T19:58:12+01:00",
+          "tree_id": "aa2a9fbce64806574e102f0f00493e8de1cbe49c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/61f6355bfa92fd31015983b0052dd720bcbbdf8a"
+        },
+        "date": 1797026559657,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 32.9204,
+            "range": "32.9414",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 33.9993,
+            "range": "34.0202",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6071.68,
+            "range": "6203.7",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3018.69,
+            "range": "3048.84",
             "unit": "ns"
           }
         ]
