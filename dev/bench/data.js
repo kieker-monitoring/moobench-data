@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797011012369,
+  "lastUpdate": 1797012099751,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -64659,6 +64659,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 893.222,
             "range": "893.753",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "59f94a4b6a8cd49f6889bb91ed15967eda3ccfbe",
+          "message": "Use full time for exit time,since only nsec part might yield much more\nrepetitions when its at the end of a second and an overflow happens",
+          "timestamp": "2026-12-11T18:16:55+01:00",
+          "tree_id": "631b37a946a3528a46bcaa36563b1acc63bd4ae1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/59f94a4b6a8cd49f6889bb91ed15967eda3ccfbe"
+        },
+        "date": 1797012099707,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.3062,
+            "range": "34.325",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 37.3575,
+            "range": "37.3997",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 345.01,
+            "range": "345.174",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 861.99,
+            "range": "862.419",
             "unit": "ns"
           }
         ]
