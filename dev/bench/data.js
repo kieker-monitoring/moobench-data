@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797016219596,
+  "lastUpdate": 1797016623552,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -64707,6 +64707,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 861.99,
             "range": "862.419",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "e8a9b2a2a7150478dec92311e3e7e52b8d6983e2",
+          "message": "Add option to read energy for c/cpp",
+          "timestamp": "2026-12-11T19:05:27+01:00",
+          "tree_id": "68c843cb22f0ff0aed74b97016787e4869278a82",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/e8a9b2a2a7150478dec92311e3e7e52b8d6983e2"
+        },
+        "date": 1797016623512,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 32.2972,
+            "range": "32.2972",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 34.7951,
+            "range": "34.7951",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 325.093,
+            "range": "325.191",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 847.197,
+            "range": "847.548",
             "unit": "ns"
           }
         ]
