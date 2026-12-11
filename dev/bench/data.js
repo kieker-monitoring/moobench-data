@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797019078740,
+  "lastUpdate": 1797019292988,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -64801,6 +64801,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 986.293,
             "range": "989.59",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "d39c8af81de68280400c416049c0340542d3df8d",
+          "message": "Add stdbool import to support c before gnu23",
+          "timestamp": "2026-12-11T20:01:24+01:00",
+          "tree_id": "ca74b9bf795546343c019fd95bed7d7699ffa47f",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/d39c8af81de68280400c416049c0340542d3df8d"
+        },
+        "date": 1797019292941,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.614,
+            "range": "35.6192",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 40.9203,
+            "range": "40.9302",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 453.904,
+            "range": "453.956",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 1474.32,
+            "range": "1478.38",
             "unit": "ns"
           }
         ]
