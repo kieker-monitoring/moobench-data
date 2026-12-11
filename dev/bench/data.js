@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797012099751,
+  "lastUpdate": 1797012617475,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -372315,6 +372315,66 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 10716.9,
             "range": "10723.9",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "59f94a4b6a8cd49f6889bb91ed15967eda3ccfbe",
+          "message": "Use full time for exit time,since only nsec part might yield much more\nrepetitions when its at the end of a second and an overflow happens",
+          "timestamp": "2026-12-11T18:16:55+01:00",
+          "tree_id": "631b37a946a3528a46bcaa36563b1acc63bd4ae1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/59f94a4b6a8cd49f6889bb91ed15967eda3ccfbe"
+        },
+        "date": 1797012617403,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 47.6638,
+            "range": "47.6645",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 542.713,
+            "range": "542.722",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 63.2294,
+            "range": "63.266",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 2191.7,
+            "range": "2191.94",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 467.757,
+            "range": "467.88",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 10662.1,
+            "range": "10664",
             "unit": "ns"
           }
         ]
