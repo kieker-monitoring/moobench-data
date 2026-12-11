@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797024025818,
+  "lastUpdate": 1797024194262,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -331010,6 +331010,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 2759.34,
             "range": "2797.28",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "e8a9b2a2a7150478dec92311e3e7e52b8d6983e2",
+          "message": "Add option to read energy for c/cpp",
+          "timestamp": "2026-12-11T19:05:27+01:00",
+          "tree_id": "68c843cb22f0ff0aed74b97016787e4869278a82",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/e8a9b2a2a7150478dec92311e3e7e52b8d6983e2"
+        },
+        "date": 1797024194193,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 38.7576,
+            "range": "38.7603",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 39.6921,
+            "range": "39.7232",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 9038.99,
+            "range": "9086.43",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 4400.37,
+            "range": "4419.26",
             "unit": "ns"
           }
         ]
