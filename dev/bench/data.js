@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797017908870,
+  "lastUpdate": 1797018243099,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -330088,6 +330088,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3134.9,
             "range": "3173.56",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "59f94a4b6a8cd49f6889bb91ed15967eda3ccfbe",
+          "message": "Use full time for exit time,since only nsec part might yield much more\nrepetitions when its at the end of a second and an overflow happens",
+          "timestamp": "2026-12-11T18:16:55+01:00",
+          "tree_id": "631b37a946a3528a46bcaa36563b1acc63bd4ae1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/59f94a4b6a8cd49f6889bb91ed15967eda3ccfbe"
+        },
+        "date": 1797018243044,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 36.7454,
+            "range": "36.772",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 38.1551,
+            "range": "38.3836",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6892.73,
+            "range": "6901.43",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 2975.12,
+            "range": "3052.21",
             "unit": "ns"
           }
         ]
