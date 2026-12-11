@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796935858153,
+  "lastUpdate": 1797009706576,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -64611,6 +64611,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 816.72,
             "range": "817.179",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "947817c4adf00405540c6ae6589ca560a3802e13",
+          "message": "Add energy reading to C#",
+          "timestamp": "2026-12-11T17:37:08+01:00",
+          "tree_id": "825407b78a57eb9424534adbb5c7685041b2c058",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/947817c4adf00405540c6ae6589ca560a3802e13"
+        },
+        "date": 1797009706531,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.6359,
+            "range": "34.6401",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 37.6514,
+            "range": "37.6633",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 350.148,
+            "range": "350.267",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 893.222,
+            "range": "893.753",
             "unit": "ns"
           }
         ]
