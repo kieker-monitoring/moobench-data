@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797015602055,
+  "lastUpdate": 1797015686412,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -372687,6 +372687,66 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 8475.57,
             "range": "8476.35",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "e8a9b2a2a7150478dec92311e3e7e52b8d6983e2",
+          "message": "Add option to read energy for c/cpp",
+          "timestamp": "2026-12-11T19:05:27+01:00",
+          "tree_id": "68c843cb22f0ff0aed74b97016787e4869278a82",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/e8a9b2a2a7150478dec92311e3e7e52b8d6983e2"
+        },
+        "date": 1797015686368,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 36.026,
+            "range": "36.0476",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 385.373,
+            "range": "385.928",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 41.9792,
+            "range": "42.0137",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 1215.98,
+            "range": "1216.58",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 273.892,
+            "range": "274.21",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 6315.11,
+            "range": "6328.34",
             "unit": "ns"
           }
         ]
