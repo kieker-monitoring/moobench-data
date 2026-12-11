@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797019292988,
+  "lastUpdate": 1797019339080,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -64849,6 +64849,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1474.32,
             "range": "1478.38",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "61f6355bfa92fd31015983b0052dd720bcbbdf8a",
+          "message": "Extend README for OTel",
+          "timestamp": "2026-12-11T19:58:12+01:00",
+          "tree_id": "aa2a9fbce64806574e102f0f00493e8de1cbe49c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/61f6355bfa92fd31015983b0052dd720bcbbdf8a"
+        },
+        "date": 1797019339009,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7397,
+            "range": "44.7398",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.5747,
+            "range": "48.5749",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 475.326,
+            "range": "475.433",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 948.995,
+            "range": "949.799",
             "unit": "ns"
           }
         ]
