@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797012617475,
+  "lastUpdate": 1797012842531,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -235287,6 +235287,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 2758,
             "range": "2758.95",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "59f94a4b6a8cd49f6889bb91ed15967eda3ccfbe",
+          "message": "Use full time for exit time,since only nsec part might yield much more\nrepetitions when its at the end of a second and an overflow happens",
+          "timestamp": "2026-12-11T18:16:55+01:00",
+          "tree_id": "631b37a946a3528a46bcaa36563b1acc63bd4ae1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/59f94a4b6a8cd49f6889bb91ed15967eda3ccfbe"
+        },
+        "date": 1797012842473,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.42,
+            "range": "37.4319",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 104.252,
+            "range": "104.68",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2843.47,
+            "range": "2866.22",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2671.79,
+            "range": "2705.2",
             "unit": "ns"
           }
         ]
