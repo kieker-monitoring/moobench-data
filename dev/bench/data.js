@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797024194262,
+  "lastUpdate": 1797024596176,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -289290,6 +289290,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1324.25,
             "range": "1457.15",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "d39c8af81de68280400c416049c0340542d3df8d",
+          "message": "Add stdbool import to support c before gnu23",
+          "timestamp": "2026-12-11T20:01:24+01:00",
+          "tree_id": "ca74b9bf795546343c019fd95bed7d7699ffa47f",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/d39c8af81de68280400c416049c0340542d3df8d"
+        },
+        "date": 1797024596132,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.6632,
+            "range": "34.6976",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 517.815,
+            "range": "518.667",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3206.08,
+            "range": "3209.44",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3288.86,
+            "range": "3290.75",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1186.31,
+            "range": "1187.72",
             "unit": "ns"
           }
         ]
