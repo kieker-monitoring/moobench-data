@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797024596176,
+  "lastUpdate": 1797024808586,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -374149,6 +374149,66 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 6315.11,
             "range": "6328.34",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "d39c8af81de68280400c416049c0340542d3df8d",
+          "message": "Add stdbool import to support c before gnu23",
+          "timestamp": "2026-12-11T20:01:24+01:00",
+          "tree_id": "ca74b9bf795546343c019fd95bed7d7699ffa47f",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/d39c8af81de68280400c416049c0340542d3df8d"
+        },
+        "date": 1797024808525,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 39.4551,
+            "range": "39.456",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 447.104,
+            "range": "447.136",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 51.8515,
+            "range": "51.8865",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 1727.91,
+            "range": "1728.39",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 355.592,
+            "range": "355.81",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 8382.57,
+            "range": "8382.92",
             "unit": "ns"
           }
         ]
