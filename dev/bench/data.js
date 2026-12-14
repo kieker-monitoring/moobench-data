@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797278638011,
+  "lastUpdate": 1797279135239,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -236987,6 +236987,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3532.95,
             "range": "3610.75",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "123ba6f71d6452baf39988a95dbb075c14469231",
+          "message": "Automate plotting of different evolution graphs",
+          "timestamp": "2026-12-14T20:15:08+01:00",
+          "tree_id": "de139d7f5eeecf1d9afebe74d951f1cc76db04e5",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/123ba6f71d6452baf39988a95dbb075c14469231"
+        },
+        "date": 1797279135166,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 28.4275,
+            "range": "28.4283",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 152.518,
+            "range": "152.762",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 4080.41,
+            "range": "4204.26",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 4279.71,
+            "range": "4357.39",
             "unit": "ns"
           }
         ]
