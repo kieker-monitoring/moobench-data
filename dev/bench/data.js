@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797278180296,
+  "lastUpdate": 1797278638011,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -65179,6 +65179,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 885.721,
             "range": "886.618",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "123ba6f71d6452baf39988a95dbb075c14469231",
+          "message": "Automate plotting of different evolution graphs",
+          "timestamp": "2026-12-14T20:15:08+01:00",
+          "tree_id": "de139d7f5eeecf1d9afebe74d951f1cc76db04e5",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/123ba6f71d6452baf39988a95dbb075c14469231"
+        },
+        "date": 1797278637941,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7599,
+            "range": "44.7601",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.7372,
+            "range": "48.7385",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 475.028,
+            "range": "475.073",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 964.46,
+            "range": "965.945",
             "unit": "ns"
           }
         ]
