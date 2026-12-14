@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797275083031,
+  "lastUpdate": 1797275415257,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -65133,6 +65133,52 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 809.123,
             "range": "809.897",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Mohamed Khaled",
+            "username": "Mkhaled4",
+            "email": "Mohnabil489@gmail.com"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "0b8acf217bbdb566d118b0869e005b959fc79eb6",
+          "message": "Fix log file names that referenced the wrong framework",
+          "timestamp": "2026-12-12T01:10:08Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/0b8acf217bbdb566d118b0869e005b959fc79eb6"
+        },
+        "date": 1797275415221,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.7087,
+            "range": "34.7266",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 37.5346,
+            "range": "37.5451",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 349.514,
+            "range": "349.886",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 885.721,
+            "range": "886.618",
             "unit": "ns"
           }
         ]
