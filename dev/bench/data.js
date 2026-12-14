@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797268763101,
+  "lastUpdate": 1797273550609,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -335408,6 +335408,46 @@ window.BENCHMARK_DATA = {
             "name": "Disabled Profiling",
             "value": 8700.99,
             "range": "8702.51",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Mohamed Khaled",
+            "username": "Mkhaled4",
+            "email": "Mohnabil489@gmail.com"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "0b8acf217bbdb566d118b0869e005b959fc79eb6",
+          "message": "Fix log file names that referenced the wrong framework",
+          "timestamp": "2026-12-12T01:10:08Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/0b8acf217bbdb566d118b0869e005b959fc79eb6"
+        },
+        "date": 1797273550560,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2338,
+            "range": "37.2354",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation and Profiling",
+            "value": 9583.57,
+            "range": "9585.99",
+            "unit": "ns"
+          },
+          {
+            "name": "Disabled Profiling",
+            "value": 8570.09,
+            "range": "8571.03",
             "unit": "ns"
           }
         ]
