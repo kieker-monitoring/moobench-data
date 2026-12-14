@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797281809258,
+  "lastUpdate": 1797284959418,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -332656,6 +332656,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 4586.87,
             "range": "4607.52",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "123ba6f71d6452baf39988a95dbb075c14469231",
+          "message": "Automate plotting of different evolution graphs",
+          "timestamp": "2026-12-14T20:15:08+01:00",
+          "tree_id": "de139d7f5eeecf1d9afebe74d951f1cc76db04e5",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/123ba6f71d6452baf39988a95dbb075c14469231"
+        },
+        "date": 1797284959358,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.0552,
+            "range": "37.0553",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 37.6166,
+            "range": "37.6445",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 7794.98,
+            "range": "7806.78",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3955.02,
+            "range": "4047.9",
             "unit": "ns"
           }
         ]
