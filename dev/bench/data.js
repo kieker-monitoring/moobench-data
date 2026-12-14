@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797279135239,
+  "lastUpdate": 1797279303644,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -290404,6 +290404,58 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1189.01,
             "range": "1190.48",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "123ba6f71d6452baf39988a95dbb075c14469231",
+          "message": "Automate plotting of different evolution graphs",
+          "timestamp": "2026-12-14T19:15:08Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/123ba6f71d6452baf39988a95dbb075c14469231"
+        },
+        "date": 1797279303601,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.4269,
+            "range": "35.4282",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 567.189,
+            "range": "567.336",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3189.14,
+            "range": "3189.65",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3234.11,
+            "range": "3234.3",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1474.16,
+            "range": "1474.52",
             "unit": "ns"
           }
         ]
