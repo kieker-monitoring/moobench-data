@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797273550609,
+  "lastUpdate": 1797273652671,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -332128,6 +332128,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3887.2,
             "range": "3920.7",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "Mohnabil489@gmail.com",
+            "name": "Mohamed Khaled",
+            "username": "Mkhaled4"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "0b8acf217bbdb566d118b0869e005b959fc79eb6",
+          "message": "Fix log file names that referenced the wrong framework",
+          "timestamp": "2026-12-14T16:41:23+01:00",
+          "tree_id": "ebcff8f63a98e92b7a103192e5ad8fbcba7f2eb2",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/0b8acf217bbdb566d118b0869e005b959fc79eb6"
+        },
+        "date": 1797273652604,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 38.8707,
+            "range": "38.8724",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 39.2419,
+            "range": "39.2433",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 9552.22,
+            "range": "9579.65",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 4586.87,
+            "range": "4607.52",
             "unit": "ns"
           }
         ]
