@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797339502886,
+  "lastUpdate": 1797339606232,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -376753,6 +376753,66 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 8471.3,
             "range": "8472.41",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "311fd2d64c6eea8079b912a6a52aefbde45bd6c6",
+          "message": "Make clear that configurations are for kieker and remove them from Otel\npython",
+          "timestamp": "2026-12-15T13:14:51+01:00",
+          "tree_id": "fdce1380dbdd501c0b30a4bb9777437202288b51",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/311fd2d64c6eea8079b912a6a52aefbde45bd6c6"
+        },
+        "date": 1797339606187,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 37.5614,
+            "range": "37.5949",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 390.719,
+            "range": "390.842",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 42.5761,
+            "range": "42.5921",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 1251.12,
+            "range": "1251.76",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 289.666,
+            "range": "289.945",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 6671.45,
+            "range": "6673.2",
             "unit": "ns"
           }
         ]
