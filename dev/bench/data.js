@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797342915557,
+  "lastUpdate": 1797343557658,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -333434,6 +333434,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 4671.18,
             "range": "4690.92",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "f231d212ad0074220218ec59f78106625b41689a",
+          "message": "Add energy measurement in go",
+          "timestamp": "2026-12-15T12:40:27+01:00",
+          "tree_id": "389dd2d42f98aa05d8bdc78a72e1855ac9d71e1d",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f231d212ad0074220218ec59f78106625b41689a"
+        },
+        "date": 1797343557603,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 36.1045,
+            "range": "36.1064",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 36.1779,
+            "range": "36.1798",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6817.4,
+            "range": "6854.64",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3039.5,
+            "range": "3079.14",
             "unit": "ns"
           }
         ]
