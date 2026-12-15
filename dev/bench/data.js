@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797350429669,
+  "lastUpdate": 1797351880515,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -333938,6 +333938,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 2999.08,
             "range": "3078.73",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "c31f4ab386c49b0c3b9d6ad077e48b7e503433ba",
+          "message": "Rename to kieker_config_path sice the path is only used for kieker",
+          "timestamp": "2026-12-15T14:56:11+01:00",
+          "tree_id": "9e976ab7f3a0d137534dbc164d58f5284f9a1419",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/c31f4ab386c49b0c3b9d6ad077e48b7e503433ba"
+        },
+        "date": 1797351880460,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 36.4545,
+            "range": "36.4658",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 36.2773,
+            "range": "36.2785",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6864.24,
+            "range": "6889.55",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3048.8,
+            "range": "3068.53",
             "unit": "ns"
           }
         ]
