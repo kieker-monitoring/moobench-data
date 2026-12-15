@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797343557658,
+  "lastUpdate": 1797344452941,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -291242,6 +291242,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1580.01,
             "range": "1580.69",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "311fd2d64c6eea8079b912a6a52aefbde45bd6c6",
+          "message": "Make clear that configurations are for kieker and remove them from Otel\npython",
+          "timestamp": "2026-12-15T13:14:51+01:00",
+          "tree_id": "fdce1380dbdd501c0b30a4bb9777437202288b51",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/311fd2d64c6eea8079b912a6a52aefbde45bd6c6"
+        },
+        "date": 1797344452886,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2005,
+            "range": "37.2011",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 590.03,
+            "range": "645.636",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3683.7,
+            "range": "3684.8",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3847.64,
+            "range": "3848.68",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1598.03,
+            "range": "1600.81",
             "unit": "ns"
           }
         ]
