@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797340483206,
+  "lastUpdate": 1797340653300,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -123785,6 +123785,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1834.55,
             "range": "1835.96",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "311fd2d64c6eea8079b912a6a52aefbde45bd6c6",
+          "message": "Make clear that configurations are for kieker and remove them from Otel\npython",
+          "timestamp": "2026-12-15T13:14:51+01:00",
+          "tree_id": "fdce1380dbdd501c0b30a4bb9777437202288b51",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/311fd2d64c6eea8079b912a6a52aefbde45bd6c6"
+        },
+        "date": 1797340653241,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2147,
+            "range": "37.2151",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1257.19,
+            "range": "1257.47",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2004.19,
+            "range": "2004.71",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1838.15,
+            "range": "1838.91",
             "unit": "ns"
           }
         ]
