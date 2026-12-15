@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797338044918,
+  "lastUpdate": 1797338836584,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -123593,6 +123593,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2272.79,
             "range": "2274.03",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "f231d212ad0074220218ec59f78106625b41689a",
+          "message": "Add energy measurement in go",
+          "timestamp": "2026-12-15T12:40:27+01:00",
+          "tree_id": "389dd2d42f98aa05d8bdc78a72e1855ac9d71e1d",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f231d212ad0074220218ec59f78106625b41689a"
+        },
+        "date": 1797338836509,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7281,
+            "range": "44.7283",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1798.94,
+            "range": "1800.64",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2987.86,
+            "range": "2990.12",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2605.14,
+            "range": "2605.67",
             "unit": "ns"
           }
         ]
