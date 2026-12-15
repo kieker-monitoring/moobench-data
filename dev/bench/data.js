@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797346121881,
+  "lastUpdate": 1797346232121,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -333638,6 +333638,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3039.5,
             "range": "3079.14",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "311fd2d64c6eea8079b912a6a52aefbde45bd6c6",
+          "message": "Make clear that configurations are for kieker and remove them from Otel\npython",
+          "timestamp": "2026-12-15T13:14:51+01:00",
+          "tree_id": "fdce1380dbdd501c0b30a4bb9777437202288b51",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/311fd2d64c6eea8079b912a6a52aefbde45bd6c6"
+        },
+        "date": 1797346232067,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.3635,
+            "range": "34.3684",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 35.1399,
+            "range": "35.1881",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6581.29,
+            "range": "6632.64",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 2999.08,
+            "range": "3078.73",
             "unit": "ns"
           }
         ]
