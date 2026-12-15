@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797340893264,
+  "lastUpdate": 1797340975085,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -237515,6 +237515,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3638.8,
             "range": "3719.14",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "311fd2d64c6eea8079b912a6a52aefbde45bd6c6",
+          "message": "Make clear that configurations are for kieker and remove them from Otel\npython",
+          "timestamp": "2026-12-15T13:14:51+01:00",
+          "tree_id": "fdce1380dbdd501c0b30a4bb9777437202288b51",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/311fd2d64c6eea8079b912a6a52aefbde45bd6c6"
+        },
+        "date": 1797340975027,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 32.2358,
+            "range": "32.2436",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 97.7609,
+            "range": "99.7775",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3999.05,
+            "range": "4000.52",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 4024.72,
+            "range": "4025.91",
             "unit": "ns"
           }
         ]
