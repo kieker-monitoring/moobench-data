@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797346881381,
+  "lastUpdate": 1797347792902,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -237803,6 +237803,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 2995.98,
             "range": "2999.28",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "ed110a8f1f6ea764baa840737297bf96b95ceeb8",
+          "message": "Enable energy measurement in PHP",
+          "timestamp": "2026-12-15T15:15:26+01:00",
+          "tree_id": "27d8613638eec95f3327d6a2afe8d512ce272541",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/ed110a8f1f6ea764baa840737297bf96b95ceeb8"
+        },
+        "date": 1797347792857,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.3912,
+            "range": "35.3915",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 98.8511,
+            "range": "100.667",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3489.65,
+            "range": "3490.05",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3543.28,
+            "range": "3544.56",
             "unit": "ns"
           }
         ]
