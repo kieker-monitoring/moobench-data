@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797346572558,
+  "lastUpdate": 1797346881381,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -65419,6 +65419,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1506.21,
             "range": "1508.29",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "ed110a8f1f6ea764baa840737297bf96b95ceeb8",
+          "message": "Enable energy measurement in PHP",
+          "timestamp": "2026-12-15T15:15:26+01:00",
+          "tree_id": "27d8613638eec95f3327d6a2afe8d512ce272541",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/ed110a8f1f6ea764baa840737297bf96b95ceeb8"
+        },
+        "date": 1797346881325,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2522,
+            "range": "37.254",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 40.069,
+            "range": "40.0708",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 385.599,
+            "range": "385.621",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 824.05,
+            "range": "824.532",
             "unit": "ns"
           }
         ]
