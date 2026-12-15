@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797337714741,
+  "lastUpdate": 1797338044918,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -237131,6 +237131,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 4279.71,
             "range": "4357.39",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "f231d212ad0074220218ec59f78106625b41689a",
+          "message": "Add energy measurement in go",
+          "timestamp": "2026-12-15T12:40:27+01:00",
+          "tree_id": "389dd2d42f98aa05d8bdc78a72e1855ac9d71e1d",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f231d212ad0074220218ec59f78106625b41689a"
+        },
+        "date": 1797338044869,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.5396,
+            "range": "35.5404",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 90.6978,
+            "range": "91.7109",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3548.87,
+            "range": "3551.57",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3546.45,
+            "range": "3548.78",
             "unit": "ns"
           }
         ]
