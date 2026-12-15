@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797339821330,
+  "lastUpdate": 1797340213705,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -237323,6 +237323,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3546.45,
             "range": "3548.78",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "e82f05f20d79516f2c4ae02711b650816443640a",
+          "message": "Enable energy reading in python",
+          "timestamp": "2026-12-15T13:12:08+01:00",
+          "tree_id": "e23c14166aa9997497902685b99d6300eaaf8de4",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/e82f05f20d79516f2c4ae02711b650816443640a"
+        },
+        "date": 1797340213632,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7899,
+            "range": "44.7901",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 128.188,
+            "range": "130.06",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3538.72,
+            "range": "3668.93",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3638.8,
+            "range": "3719.14",
             "unit": "ns"
           }
         ]
