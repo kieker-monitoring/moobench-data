@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797380525929,
+  "lastUpdate": 1797385596289,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -334178,6 +334178,52 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 5339.6,
             "range": "5392.04",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "ed110a8f1f6ea764baa840737297bf96b95ceeb8",
+          "message": "Enable energy measurement in PHP",
+          "timestamp": "2026-12-15T14:15:26Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/ed110a8f1f6ea764baa840737297bf96b95ceeb8"
+        },
+        "date": 1797385596227,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.5763,
+            "range": "44.577",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 44.7956,
+            "range": "44.7957",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 9977.22,
+            "range": "10112.3",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 4910.87,
+            "range": "4962.11",
             "unit": "ns"
           }
         ]
