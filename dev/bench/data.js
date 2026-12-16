@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797377875886,
+  "lastUpdate": 1797380393555,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -291742,6 +291742,58 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1462.63,
             "range": "1462.94",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "ed110a8f1f6ea764baa840737297bf96b95ceeb8",
+          "message": "Enable energy measurement in PHP",
+          "timestamp": "2026-12-15T14:15:26Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/ed110a8f1f6ea764baa840737297bf96b95ceeb8"
+        },
+        "date": 1797380393513,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.528,
+            "range": "35.5292",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 573.8,
+            "range": "574.154",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3181.13,
+            "range": "3181.34",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3251.52,
+            "range": "3252.38",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1468.92,
+            "range": "1469.33",
             "unit": "ns"
           }
         ]
