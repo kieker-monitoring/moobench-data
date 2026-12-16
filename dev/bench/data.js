@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797431940385,
+  "lastUpdate": 1797432517856,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -124165,6 +124165,52 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2611.27,
             "range": "2612.25",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Mohamed Khaled",
+            "username": "Mkhaled4",
+            "email": "Mohnabil489@gmail.com"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "766c6d415b28c2749107fb459fbe01d496739ecc",
+          "message": "Add GRID mode and configurable sizes to measureScaling.sh",
+          "timestamp": "2026-12-12T04:41:14Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/766c6d415b28c2749107fb459fbe01d496739ecc"
+        },
+        "date": 1797432517811,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.213,
+            "range": "37.2133",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1238.61,
+            "range": "1238.89",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2008.36,
+            "range": "2008.69",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1821.07,
+            "range": "1821.54",
             "unit": "ns"
           }
         ]
