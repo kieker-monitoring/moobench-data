@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797440665983,
+  "lastUpdate": 1797501553535,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -65559,6 +65559,52 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 906.217,
             "range": "907.284",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Mohamed Khaled",
+            "username": "Mkhaled4",
+            "email": "Mohnabil489@gmail.com"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "766c6d415b28c2749107fb459fbe01d496739ecc",
+          "message": "Add GRID mode and configurable sizes to measureScaling.sh",
+          "timestamp": "2026-12-12T04:41:14Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/766c6d415b28c2749107fb459fbe01d496739ecc"
+        },
+        "date": 1797501553473,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.737,
+            "range": "44.7371",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.5816,
+            "range": "48.5832",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 472.287,
+            "range": "472.381",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 992.066,
+            "range": "1001.45",
             "unit": "ns"
           }
         ]
