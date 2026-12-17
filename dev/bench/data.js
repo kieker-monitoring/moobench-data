@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797533021005,
+  "lastUpdate": 1797535310016,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -292416,6 +292416,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2054.92,
             "range": "2057.43",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "0c854d38d15a9ba42deab9d5b614cddb40a91b72",
+          "message": "Add all frameworks and skip RAM where not obtainable",
+          "timestamp": "2026-12-17T18:38:10+01:00",
+          "tree_id": "522616c42998a08b66418aa79c894ba481a45844",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/0c854d38d15a9ba42deab9d5b614cddb40a91b72"
+        },
+        "date": 1797535309954,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 36.9485,
+            "range": "36.9512",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 674.724,
+            "range": "738.96",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 4355.67,
+            "range": "4356.23",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 4477.15,
+            "range": "4478.57",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1908.56,
+            "range": "1909.05",
             "unit": "ns"
           }
         ]
