@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797501631633,
+  "lastUpdate": 1797502165163,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -379251,6 +379251,64 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 10688,
             "range": "10688.5",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Mohamed Khaled",
+            "username": "Mkhaled4",
+            "email": "Mohnabil489@gmail.com"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "766c6d415b28c2749107fb459fbe01d496739ecc",
+          "message": "Add GRID mode and configurable sizes to measureScaling.sh",
+          "timestamp": "2026-12-12T04:41:14Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/766c6d415b28c2749107fb459fbe01d496739ecc"
+        },
+        "date": 1797502165116,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 40.7662,
+            "range": "40.8012",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 455.182,
+            "range": "455.193",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 53.1375,
+            "range": "53.1425",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 1562.18,
+            "range": "1562.6",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 358.008,
+            "range": "359.067",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 7346.66,
+            "range": "7347.49",
             "unit": "ns"
           }
         ]
