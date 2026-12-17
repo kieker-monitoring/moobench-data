@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797509139797,
+  "lastUpdate": 1797509243237,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -368798,6 +368798,70 @@ window.BENCHMARK_DATA = {
             "name": "Binary TCP - B",
             "value": 40656.4,
             "range": "40668.7",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Mohamed Khaled",
+            "username": "Mkhaled4",
+            "email": "Mohnabil489@gmail.com"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "766c6d415b28c2749107fb459fbe01d496739ecc",
+          "message": "Add GRID mode and configurable sizes to measureScaling.sh",
+          "timestamp": "2026-12-12T04:41:14Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/766c6d415b28c2749107fb459fbe01d496739ecc"
+        },
+        "date": 1797509243176,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 323.542,
+            "range": "323.616",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe - A",
+            "value": 795.601,
+            "range": "795.879",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe - B",
+            "value": 805.04,
+            "range": "805.349",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging - A",
+            "value": 26222.4,
+            "range": "26223.7",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging - B",
+            "value": 7361.99,
+            "range": "7362.15",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary TCP - A",
+            "value": 121243,
+            "range": "121451",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary TCP - B",
+            "value": 55679.7,
+            "range": "55690.6",
             "unit": "ns"
           }
         ]
