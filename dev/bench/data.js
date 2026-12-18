@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797598492497,
+  "lastUpdate": 1797598704487,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -124587,6 +124587,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1470.96,
             "range": "1472.34",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "d332ad4d11bbe0fb261e467c5167fb51fe17671f",
+          "message": "Add unit test for OpenTelemetry-python (should fail now due to missed\nvariable name change)",
+          "timestamp": "2026-12-18T12:53:30+01:00",
+          "tree_id": "ac202a67270b000abfc43d0e8d26dbc02e517e87",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/d332ad4d11bbe0fb261e467c5167fb51fe17671f"
+        },
+        "date": 1797598704421,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 38.0331,
+            "range": "38.05",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1594.87,
+            "range": "1595.46",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2748.36,
+            "range": "2748.61",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2453.41,
+            "range": "2453.72",
             "unit": "ns"
           }
         ]
