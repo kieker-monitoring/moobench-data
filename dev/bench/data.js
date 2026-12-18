@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797601176827,
+  "lastUpdate": 1797603858457,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -335618,6 +335618,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3083.47,
             "range": "3112.82",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "d332ad4d11bbe0fb261e467c5167fb51fe17671f",
+          "message": "Add unit test for OpenTelemetry-python (should fail now due to missed\nvariable name change)",
+          "timestamp": "2026-12-18T12:53:30+01:00",
+          "tree_id": "ac202a67270b000abfc43d0e8d26dbc02e517e87",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/d332ad4d11bbe0fb261e467c5167fb51fe17671f"
+        },
+        "date": 1797603858395,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 29.9565,
+            "range": "30.0493",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 30.0265,
+            "range": "30.2567",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 7050.7,
+            "range": "7064.27",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3271.92,
+            "range": "3299.72",
             "unit": "ns"
           }
         ]
