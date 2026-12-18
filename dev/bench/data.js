@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797594426659,
+  "lastUpdate": 1797597603767,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -65699,6 +65699,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 858.248,
             "range": "858.711",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "d332ad4d11bbe0fb261e467c5167fb51fe17671f",
+          "message": "Add unit test for OpenTelemetry-python (should fail now due to missed\nvariable name change)",
+          "timestamp": "2026-12-18T12:53:30+01:00",
+          "tree_id": "ac202a67270b000abfc43d0e8d26dbc02e517e87",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/d332ad4d11bbe0fb261e467c5167fb51fe17671f"
+        },
+        "date": 1797597603708,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2767,
+            "range": "37.2781",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 40.1441,
+            "range": "40.146",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 390.213,
+            "range": "390.285",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 815.051,
+            "range": "815.418",
             "unit": "ns"
           }
         ]
