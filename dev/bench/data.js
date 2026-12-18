@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797605537137,
+  "lastUpdate": 1797605955558,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -238885,6 +238885,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 2817.02,
             "range": "2834.59",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "cd480cd5f9a7fc87382f01ca837a967d1f81ae9e",
+          "message": "Enable to set a maximum number of calls for measureScaling.sh",
+          "timestamp": "2026-12-18T15:02:21+01:00",
+          "tree_id": "fd7f00ecc1eb4504e225bc87d482b3ea8d80e61c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/cd480cd5f9a7fc87382f01ca837a967d1f81ae9e"
+        },
+        "date": 1797605955499,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.43,
+            "range": "35.4307",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 100.423,
+            "range": "101.589",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3526.75,
+            "range": "3527.95",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3536.62,
+            "range": "3538.24",
             "unit": "ns"
           }
         ]
