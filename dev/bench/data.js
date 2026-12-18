@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797588285273,
+  "lastUpdate": 1797591410993,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -292608,6 +292608,58 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1908.56,
             "range": "1909.05",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "0c854d38d15a9ba42deab9d5b614cddb40a91b72",
+          "message": "Add all frameworks and skip RAM where not obtainable",
+          "timestamp": "2026-12-17T17:38:10Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/0c854d38d15a9ba42deab9d5b614cddb40a91b72"
+        },
+        "date": 1797591410932,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7778,
+            "range": "44.7779",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 846.754,
+            "range": "846.986",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 5102.66,
+            "range": "5103.75",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 5363.66,
+            "range": "5365.05",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2070.95,
+            "range": "2074.17",
             "unit": "ns"
           }
         ]
