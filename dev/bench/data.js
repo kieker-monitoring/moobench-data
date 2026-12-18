@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797603858457,
+  "lastUpdate": 1797605369928,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -65747,6 +65747,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 815.051,
             "range": "815.418",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "cd480cd5f9a7fc87382f01ca837a967d1f81ae9e",
+          "message": "Enable to set a maximum number of calls for measureScaling.sh",
+          "timestamp": "2026-12-18T15:02:21+01:00",
+          "tree_id": "fd7f00ecc1eb4504e225bc87d482b3ea8d80e61c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/cd480cd5f9a7fc87382f01ca837a967d1f81ae9e"
+        },
+        "date": 1797605369887,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 33.3465,
+            "range": "33.3599",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 35.9949,
+            "range": "36.0083",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 336.104,
+            "range": "336.463",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 869.777,
+            "range": "871.543",
             "unit": "ns"
           }
         ]
