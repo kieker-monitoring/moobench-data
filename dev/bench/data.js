@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797597697334,
+  "lastUpdate": 1797597921130,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -238645,6 +238645,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3550.35,
             "range": "3551.32",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "d332ad4d11bbe0fb261e467c5167fb51fe17671f",
+          "message": "Add unit test for OpenTelemetry-python (should fail now due to missed\nvariable name change)",
+          "timestamp": "2026-12-18T12:53:30+01:00",
+          "tree_id": "ac202a67270b000abfc43d0e8d26dbc02e517e87",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/d332ad4d11bbe0fb261e467c5167fb51fe17671f"
+        },
+        "date": 1797597921081,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 33.9969,
+            "range": "34.0313",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 78.915,
+            "range": "80.855",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2749.22,
+            "range": "2754.1",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2804.5,
+            "range": "2807.27",
             "unit": "ns"
           }
         ]
