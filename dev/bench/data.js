@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797673499232,
+  "lastUpdate": 1797673674405,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -124777,6 +124777,52 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2627.81,
             "range": "2628.78",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "cd480cd5f9a7fc87382f01ca837a967d1f81ae9e",
+          "message": "Enable to set a maximum number of calls for measureScaling.sh",
+          "timestamp": "2026-12-18T14:02:21Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/cd480cd5f9a7fc87382f01ca837a967d1f81ae9e"
+        },
+        "date": 1797673674351,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 38.0404,
+            "range": "38.0473",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1575.65,
+            "range": "1577.54",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2770.92,
+            "range": "2771.7",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2447.61,
+            "range": "2448.51",
             "unit": "ns"
           }
         ]
