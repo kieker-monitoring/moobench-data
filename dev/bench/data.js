@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797759923584,
+  "lastUpdate": 1797760437969,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -125013,6 +125013,52 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1812.59,
             "range": "1812.81",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "f113625ebff951a274b5e951c6ad07ab04a7ac80",
+          "message": "Fix pure depth scaling",
+          "timestamp": "2026-12-19T21:14:33Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f113625ebff951a274b5e951c6ad07ab04a7ac80"
+        },
+        "date": 1797760437911,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.732,
+            "range": "44.732",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1853.3,
+            "range": "1854.1",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2994.92,
+            "range": "2996.02",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2634.16,
+            "range": "2634.68",
             "unit": "ns"
           }
         ]
