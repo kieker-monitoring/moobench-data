@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797794451738,
+  "lastUpdate": 1797795096974,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -337418,6 +337418,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 2699.1,
             "range": "2808.42",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "69aa8d49a7f4d9a4d82029038705495c0d8b72d0",
+          "message": "Update to Gradle 9.9.4",
+          "timestamp": "2026-12-20T18:10:48+01:00",
+          "tree_id": "4f66aac5546751253a65e423d75a934aa0f641b8",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/69aa8d49a7f4d9a4d82029038705495c0d8b72d0"
+        },
+        "date": 1797795096925,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 33.1728,
+            "range": "33.1906",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 33.6829,
+            "range": "33.7137",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6151.02,
+            "range": "6193.13",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 2995.05,
+            "range": "3031.29",
             "unit": "ns"
           }
         ]
