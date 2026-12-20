@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797790087747,
+  "lastUpdate": 1797790327690,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -125107,6 +125107,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2634.16,
             "range": "2634.68",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "69aa8d49a7f4d9a4d82029038705495c0d8b72d0",
+          "message": "Update to Gradle 9.9.4",
+          "timestamp": "2026-12-20T18:10:48+01:00",
+          "tree_id": "4f66aac5546751253a65e423d75a934aa0f641b8",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/69aa8d49a7f4d9a4d82029038705495c0d8b72d0"
+        },
+        "date": 1797790327647,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.5057,
+            "range": "35.5272",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1125.6,
+            "range": "1125.84",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 1954.87,
+            "range": "1955.16",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1779.07,
+            "range": "1779.29",
             "unit": "ns"
           }
         ]
