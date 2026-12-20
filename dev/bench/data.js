@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797725228377,
+  "lastUpdate": 1797759923584,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -65889,6 +65889,52 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 710.98,
             "range": "711.973",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "f113625ebff951a274b5e951c6ad07ab04a7ac80",
+          "message": "Fix pure depth scaling",
+          "timestamp": "2026-12-19T21:14:33Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f113625ebff951a274b5e951c6ad07ab04a7ac80"
+        },
+        "date": 1797759923525,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7833,
+            "range": "44.7836",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.6462,
+            "range": "48.6471",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 478.773,
+            "range": "478.818",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 968.653,
+            "range": "972.56",
             "unit": "ns"
           }
         ]
