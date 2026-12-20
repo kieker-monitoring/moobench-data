@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797790327690,
+  "lastUpdate": 1797790841844,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -65983,6 +65983,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 800.406,
             "range": "801.555",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "391727df991bc6969baa1f832a64498509d1d752",
+          "message": "Enable getting counters using perf",
+          "timestamp": "2026-12-20T18:34:56+01:00",
+          "tree_id": "24130a622786e1a72c30a853ff17f78dd589f6d0",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/391727df991bc6969baa1f832a64498509d1d752"
+        },
+        "date": 1797790841777,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 28.463,
+            "range": "28.4646",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 38.5013,
+            "range": "38.5265",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 441.404,
+            "range": "441.46",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 1193.68,
+            "range": "1195.7",
             "unit": "ns"
           }
         ]
