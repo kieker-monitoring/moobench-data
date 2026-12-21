@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797874336593,
+  "lastUpdate": 1797874464904,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -240401,6 +240401,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 2812.52,
             "range": "2823.82",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "874e6bfe63c9b20306ace6acee8d4a61fb25b610",
+          "message": "Cleanup: benchmark/ is no longer used (instead SuT-java), test.rc is never used\n(had wrong configurations), and defined environment variables from\nsetup.sh did not work and were never used",
+          "timestamp": "2026-12-21T17:41:49+01:00",
+          "tree_id": "5558377a8fdeeed6c0f7153e05e2cb94c398c2f1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/874e6bfe63c9b20306ace6acee8d4a61fb25b610"
+        },
+        "date": 1797874464852,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.4651,
+            "range": "34.5628",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 77.0665,
+            "range": "78.9498",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2777.16,
+            "range": "2780.44",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2811.54,
+            "range": "2813.93",
             "unit": "ns"
           }
         ]
