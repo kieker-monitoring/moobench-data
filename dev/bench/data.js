@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797879873427,
+  "lastUpdate": 1797880322148,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -338922,6 +338922,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 2969.28,
             "range": "3038.58",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "25fe6b4761bd111e666db837f168c67d79991075",
+          "message": "Remove unused todo file",
+          "timestamp": "2026-12-21T17:47:55+01:00",
+          "tree_id": "00dbb45260b34472d898b742b39d0437f8a6e1aa",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/25fe6b4761bd111e666db837f168c67d79991075"
+        },
+        "date": 1797880322103,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 32.9394,
+            "range": "32.9824",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 34.9746,
+            "range": "35.0876",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 5978.14,
+            "range": "5993.61",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 2764.99,
+            "range": "2834.28",
             "unit": "ns"
           }
         ]
