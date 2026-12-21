@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797879455813,
+  "lastUpdate": 1797879873427,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -338874,6 +338874,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 4858.5,
             "range": "4944.86",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "874e6bfe63c9b20306ace6acee8d4a61fb25b610",
+          "message": "Cleanup: benchmark/ is no longer used (instead SuT-java), test.rc is never used\n(had wrong configurations), and defined environment variables from\nsetup.sh did not work and were never used",
+          "timestamp": "2026-12-21T17:41:49+01:00",
+          "tree_id": "5558377a8fdeeed6c0f7153e05e2cb94c398c2f1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/874e6bfe63c9b20306ace6acee8d4a61fb25b610"
+        },
+        "date": 1797879873377,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.4876,
+            "range": "35.5279",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 35.885,
+            "range": "35.9203",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6615.96,
+            "range": "6675.62",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 2969.28,
+            "range": "3038.58",
             "unit": "ns"
           }
         ]
