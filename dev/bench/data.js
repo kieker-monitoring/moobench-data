@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797880423879,
+  "lastUpdate": 1797880471049,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -295592,6 +295592,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1713.77,
             "range": "1887.2",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "585bf08a8935e2ff2acfa92f9f1578ccd36dc508",
+          "message": "Java version was not printed (since its printed to stderr) and is not\nneeded at this point",
+          "timestamp": "2026-12-21T17:44:24+01:00",
+          "tree_id": "b7b95338e4f9ab87a3587865c27daa0f1c00df9f",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/585bf08a8935e2ff2acfa92f9f1578ccd36dc508"
+        },
+        "date": 1797880470998,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.4723,
+            "range": "35.4737",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 566.304,
+            "range": "566.494",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3174.35,
+            "range": "3174.77",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3222.99,
+            "range": "3223.1",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1461.54,
+            "range": "1462.21",
             "unit": "ns"
           }
         ]
