@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797880471049,
+  "lastUpdate": 1797880917052,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -66317,6 +66317,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 831.355,
             "range": "832.031",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "25fe6b4761bd111e666db837f168c67d79991075",
+          "message": "Remove unused todo file",
+          "timestamp": "2026-12-21T17:47:55+01:00",
+          "tree_id": "00dbb45260b34472d898b742b39d0437f8a6e1aa",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/25fe6b4761bd111e666db837f168c67d79991075"
+        },
+        "date": 1797880916993,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.7541,
+            "range": "37.8358",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 40.4813,
+            "range": "40.5358",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 394.38,
+            "range": "394.605",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 824.917,
+            "range": "826.729",
             "unit": "ns"
           }
         ]
