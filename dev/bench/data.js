@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797883187247,
+  "lastUpdate": 1797885068330,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -385571,6 +385571,66 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 7303.23,
             "range": "7304.12",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "f362ae0d8083f1718424a95351ccb3ac62faf0a1",
+          "message": "Add otlp-receiver (equivalent to dummy kieker receiver)",
+          "timestamp": "2026-12-21T20:44:29+01:00",
+          "tree_id": "d27aa905941b05247238a3e440def0693e423022",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f362ae0d8083f1718424a95351ccb3ac62faf0a1"
+        },
+        "date": 1797885068277,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 40.1076,
+            "range": "40.1092",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 455.754,
+            "range": "455.769",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 54.0718,
+            "range": "54.1253",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 1547.28,
+            "range": "1548.12",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 357.405,
+            "range": "358.349",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 7232.56,
+            "range": "7235.98",
             "unit": "ns"
           }
         ]
