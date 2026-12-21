@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797878976502,
+  "lastUpdate": 1797879295995,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -66269,6 +66269,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 925.628,
             "range": "926.379",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "585bf08a8935e2ff2acfa92f9f1578ccd36dc508",
+          "message": "Java version was not printed (since its printed to stderr) and is not\nneeded at this point",
+          "timestamp": "2026-12-21T17:44:24+01:00",
+          "tree_id": "b7b95338e4f9ab87a3587865c27daa0f1c00df9f",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/585bf08a8935e2ff2acfa92f9f1578ccd36dc508"
+        },
+        "date": 1797879295934,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1688,
+            "range": "37.1688",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 40.139,
+            "range": "40.141",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 385.81,
+            "range": "385.847",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 831.355,
+            "range": "832.031",
             "unit": "ns"
           }
         ]
