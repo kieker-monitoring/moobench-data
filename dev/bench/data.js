@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797876209793,
+  "lastUpdate": 1797877028077,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -66221,6 +66221,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1177.94,
             "range": "1179.55",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "874e6bfe63c9b20306ace6acee8d4a61fb25b610",
+          "message": "Cleanup: benchmark/ is no longer used (instead SuT-java), test.rc is never used\n(had wrong configurations), and defined environment variables from\nsetup.sh did not work and were never used",
+          "timestamp": "2026-12-21T17:41:49+01:00",
+          "tree_id": "5558377a8fdeeed6c0f7153e05e2cb94c398c2f1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/874e6bfe63c9b20306ace6acee8d4a61fb25b610"
+        },
+        "date": 1797877028012,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 36.2689,
+            "range": "36.2855",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 39.579,
+            "range": "39.6042",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 364.338,
+            "range": "364.636",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 925.628,
+            "range": "926.379",
             "unit": "ns"
           }
         ]
