@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797874285633,
+  "lastUpdate": 1797874336593,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -384281,6 +384281,66 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 7012.92,
             "range": "7013.21",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "874e6bfe63c9b20306ace6acee8d4a61fb25b610",
+          "message": "Cleanup: benchmark/ is no longer used (instead SuT-java), test.rc is never used\n(had wrong configurations), and defined environment variables from\nsetup.sh did not work and were never used",
+          "timestamp": "2026-12-21T17:41:49+01:00",
+          "tree_id": "5558377a8fdeeed6c0f7153e05e2cb94c398c2f1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/874e6bfe63c9b20306ace6acee8d4a61fb25b610"
+        },
+        "date": 1797874336534,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 39.6145,
+            "range": "39.6179",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 449.59,
+            "range": "449.621",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 51.7043,
+            "range": "51.7459",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 1738.96,
+            "range": "1739.28",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 361.123,
+            "range": "361.371",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 8410.74,
+            "range": "8411.9",
             "unit": "ns"
           }
         ]
