@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797885068330,
+  "lastUpdate": 1797885212546,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -66413,6 +66413,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1193.58,
             "range": "1194.88",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "f362ae0d8083f1718424a95351ccb3ac62faf0a1",
+          "message": "Add otlp-receiver (equivalent to dummy kieker receiver)",
+          "timestamp": "2026-12-21T20:44:29+01:00",
+          "tree_id": "d27aa905941b05247238a3e440def0693e423022",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f362ae0d8083f1718424a95351ccb3ac62faf0a1"
+        },
+        "date": 1797885212471,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7344,
+            "range": "44.7345",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.5269,
+            "range": "48.5277",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 475.178,
+            "range": "475.209",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 966.224,
+            "range": "966.925",
             "unit": "ns"
           }
         ]
