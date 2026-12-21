@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797874537697,
+  "lastUpdate": 1797875102854,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -125583,6 +125583,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2488.05,
             "range": "2488.35",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "874e6bfe63c9b20306ace6acee8d4a61fb25b610",
+          "message": "Cleanup: benchmark/ is no longer used (instead SuT-java), test.rc is never used\n(had wrong configurations), and defined environment variables from\nsetup.sh did not work and were never used",
+          "timestamp": "2026-12-21T17:41:49+01:00",
+          "tree_id": "5558377a8fdeeed6c0f7153e05e2cb94c398c2f1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/874e6bfe63c9b20306ace6acee8d4a61fb25b610"
+        },
+        "date": 1797875102783,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1633,
+            "range": "37.1634",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1244.41,
+            "range": "1245.42",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2006.02,
+            "range": "2006.17",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1846.9,
+            "range": "1847.36",
             "unit": "ns"
           }
         ]
