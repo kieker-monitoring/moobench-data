@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797874464904,
+  "lastUpdate": 1797874537697,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -240449,6 +240449,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 2811.54,
             "range": "2813.93",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "585bf08a8935e2ff2acfa92f9f1578ccd36dc508",
+          "message": "Java version was not printed (since its printed to stderr) and is not\nneeded at this point",
+          "timestamp": "2026-12-21T17:44:24+01:00",
+          "tree_id": "b7b95338e4f9ab87a3587865c27daa0f1c00df9f",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/585bf08a8935e2ff2acfa92f9f1578ccd36dc508"
+        },
+        "date": 1797874537654,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 32.7717,
+            "range": "32.7776",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 73.5147,
+            "range": "74.1996",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2711.79,
+            "range": "2712.97",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2732.85,
+            "range": "2736.01",
             "unit": "ns"
           }
         ]
