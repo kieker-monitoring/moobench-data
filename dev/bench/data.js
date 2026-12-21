@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797879295995,
+  "lastUpdate": 1797879455813,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -125823,6 +125823,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2416.77,
             "range": "2417.92",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "fc5d87130e09d5c7e4ae8332bc5da37d0958ed4d",
+          "message": "Remove unused configuration file templates",
+          "timestamp": "2026-12-21T17:49:00+01:00",
+          "tree_id": "17120586634c442ac626f95909d8a17e00000180",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/fc5d87130e09d5c7e4ae8332bc5da37d0958ed4d"
+        },
+        "date": 1797879455741,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.8124,
+            "range": "44.8129",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1843.49,
+            "range": "1846.28",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2983.71,
+            "range": "2984.3",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2625.41,
+            "range": "2627.04",
             "unit": "ns"
           }
         ]
