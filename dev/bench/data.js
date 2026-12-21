@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797881241859,
+  "lastUpdate": 1797881504130,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -66365,6 +66365,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 824.917,
             "range": "826.729",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "fc5d87130e09d5c7e4ae8332bc5da37d0958ed4d",
+          "message": "Remove unused configuration file templates",
+          "timestamp": "2026-12-21T17:49:00+01:00",
+          "tree_id": "17120586634c442ac626f95909d8a17e00000180",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/fc5d87130e09d5c7e4ae8332bc5da37d0958ed4d"
+        },
+        "date": 1797881504082,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 28.5347,
+            "range": "28.6243",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 32.564,
+            "range": "32.6282",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 380.161,
+            "range": "380.966",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 1193.58,
+            "range": "1194.88",
             "unit": "ns"
           }
         ]
