@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797877028077,
+  "lastUpdate": 1797877549086,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -295346,6 +295346,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1578.35,
             "range": "1578.73",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "874e6bfe63c9b20306ace6acee8d4a61fb25b610",
+          "message": "Cleanup: benchmark/ is no longer used (instead SuT-java), test.rc is never used\n(had wrong configurations), and defined environment variables from\nsetup.sh did not work and were never used",
+          "timestamp": "2026-12-21T17:41:49+01:00",
+          "tree_id": "5558377a8fdeeed6c0f7153e05e2cb94c398c2f1",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/874e6bfe63c9b20306ace6acee8d4a61fb25b610"
+        },
+        "date": 1797877549025,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 36.8998,
+            "range": "36.9013",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 743.42,
+            "range": "743.598",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 4354.85,
+            "range": "4355.33",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 4032.13,
+            "range": "4451.03",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1713.77,
+            "range": "1887.2",
             "unit": "ns"
           }
         ]
