@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797962863908,
+  "lastUpdate": 1797963321104,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -242221,6 +242221,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3481.78,
             "range": "3540.63",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "154c27c4b58487d5e8f995bb7e4a40929ce5198e",
+          "message": "Use gradle cache whenever possible",
+          "timestamp": "2026-12-22T18:21:31+01:00",
+          "tree_id": "35058af7f793dddfd31e04a88cb28c91e31ba65d",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/154c27c4b58487d5e8f995bb7e4a40929ce5198e"
+        },
+        "date": 1797963321052,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.4334,
+            "range": "35.4355",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 92.3771,
+            "range": "93.7691",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3522.83,
+            "range": "3523.6",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3531.86,
+            "range": "3532.74",
             "unit": "ns"
           }
         ]
