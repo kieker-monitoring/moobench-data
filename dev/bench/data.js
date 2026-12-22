@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797939804065,
+  "lastUpdate": 1797939857981,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -296690,6 +296690,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1165.74,
             "range": "1166.44",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "dad1865df4c52e7e6b798f12d83bc69596b10471",
+          "message": "Add configuration with empty receiver-otlp in java",
+          "timestamp": "2026-12-22T10:32:33+01:00",
+          "tree_id": "10948931152701a2369b9f7a8947da96f207b659",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/dad1865df4c52e7e6b798f12d83bc69596b10471"
+        },
+        "date": 1797939857912,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 40.063,
+            "range": "40.1018",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 627.771,
+            "range": "688.134",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 4090,
+            "range": "4093.16",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 4171.71,
+            "range": "4176.29",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1745.19,
+            "range": "1746.51",
             "unit": "ns"
           }
         ]
