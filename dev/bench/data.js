@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797950533466,
+  "lastUpdate": 1797951617411,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -341342,6 +341342,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 2988.17,
             "range": "3020.03",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "4134eac8978d3078152646e34ed190b8001a762a",
+          "message": "Add receiver-otlp for go and python",
+          "timestamp": "2026-12-22T10:40:05+01:00",
+          "tree_id": "2ba0297e2cccffcdbeb7feff14937953909dac78",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/4134eac8978d3078152646e34ed190b8001a762a"
+        },
+        "date": 1797951617336,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 45.1208,
+            "range": "45.1869",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 45.029,
+            "range": "45.0337",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 10569.7,
+            "range": "10600.3",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 5431.93,
+            "range": "5526.01",
             "unit": "ns"
           }
         ]
