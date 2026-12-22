@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797945347025,
+  "lastUpdate": 1797945904395,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -126447,6 +126447,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2593.19,
             "range": "2593.6",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "9d1aa5f4278137e9ee61ce5d923b6ad6806b25f6",
+          "message": "Add receiver-otlp configuration for C#",
+          "timestamp": "2026-12-22T10:39:10+01:00",
+          "tree_id": "2be0c7ac58ea5dda22e883e1f14ee166ab0a2d20",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/9d1aa5f4278137e9ee61ce5d923b6ad6806b25f6"
+        },
+        "date": 1797945904331,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 38.0835,
+            "range": "38.0903",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1588.22,
+            "range": "1588.75",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2787.34,
+            "range": "2787.93",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2435.62,
+            "range": "2435.92",
             "unit": "ns"
           }
         ]
