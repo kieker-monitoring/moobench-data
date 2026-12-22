@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797948038991,
+  "lastUpdate": 1797948486674,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -126591,6 +126591,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1986.74,
             "range": "1990.55",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "623e8b7be11a3e8608c791e7d3b832aff8b6b484",
+          "message": "Add empty receiver-otlp configuration as default configuration",
+          "timestamp": "2026-12-22T10:41:57+01:00",
+          "tree_id": "3cf35d1e65f25236be60fcc67762d79aa1326892",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/623e8b7be11a3e8608c791e7d3b832aff8b6b484"
+        },
+        "date": 1797948486603,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2462,
+            "range": "37.2471",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1243.07,
+            "range": "1243.23",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2028.8,
+            "range": "2029.31",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1830.09,
+            "range": "1830.5",
             "unit": "ns"
           }
         ]
