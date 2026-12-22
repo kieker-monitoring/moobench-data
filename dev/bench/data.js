@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797939857981,
+  "lastUpdate": 1797940191534,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -241553,6 +241553,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 2830.55,
             "range": "2837.82",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "4134eac8978d3078152646e34ed190b8001a762a",
+          "message": "Add receiver-otlp for go and python",
+          "timestamp": "2026-12-22T10:40:05+01:00",
+          "tree_id": "2ba0297e2cccffcdbeb7feff14937953909dac78",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/4134eac8978d3078152646e34ed190b8001a762a"
+        },
+        "date": 1797940191476,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.2227,
+            "range": "37.2229",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 100.57,
+            "range": "101.247",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2801.93,
+            "range": "2828.49",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2778.39,
+            "range": "2805.43",
             "unit": "ns"
           }
         ]
