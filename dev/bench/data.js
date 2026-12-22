@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797946833163,
+  "lastUpdate": 1797947581776,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -126495,6 +126495,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2435.62,
             "range": "2435.92",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "4134eac8978d3078152646e34ed190b8001a762a",
+          "message": "Add receiver-otlp for go and python",
+          "timestamp": "2026-12-22T10:40:05+01:00",
+          "tree_id": "2ba0297e2cccffcdbeb7feff14937953909dac78",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/4134eac8978d3078152646e34ed190b8001a762a"
+        },
+        "date": 1797947581717,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.4003,
+            "range": "37.4113",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1253.83,
+            "range": "1254.71",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2016.18,
+            "range": "2016.6",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1830.62,
+            "range": "1831.26",
             "unit": "ns"
           }
         ]
