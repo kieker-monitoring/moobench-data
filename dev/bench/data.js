@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797969918909,
+  "lastUpdate": 1797970221292,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -242365,6 +242365,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3531.86,
             "range": "3532.74",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "8d246a524274c54aa00008fde662aebb6b254861",
+          "message": "Support gRPC otlp export for c++",
+          "timestamp": "2026-12-22T20:18:20+01:00",
+          "tree_id": "fea6dbf01bcda3906f579c40fa35865a092aa801",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/8d246a524274c54aa00008fde662aebb6b254861"
+        },
+        "date": 1797970221243,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.5136,
+            "range": "34.5162",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 74.3561,
+            "range": "75.5227",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2786.39,
+            "range": "2787.19",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2787.25,
+            "range": "2788.22",
             "unit": "ns"
           }
         ]
