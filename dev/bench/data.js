@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797936219439,
+  "lastUpdate": 1797936976806,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -386525,6 +386525,66 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 6285.04,
             "range": "6296.69",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "dad1865df4c52e7e6b798f12d83bc69596b10471",
+          "message": "Add configuration with empty receiver-otlp in java",
+          "timestamp": "2026-12-22T10:32:33+01:00",
+          "tree_id": "10948931152701a2369b9f7a8947da96f207b659",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/dad1865df4c52e7e6b798f12d83bc69596b10471"
+        },
+        "date": 1797936976761,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 40.3468,
+            "range": "40.3622",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 455.364,
+            "range": "455.371",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 53.6939,
+            "range": "53.7607",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 1521.04,
+            "range": "1521.09",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 344.995,
+            "range": "346.031",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 7203.12,
+            "range": "7204.08",
             "unit": "ns"
           }
         ]
