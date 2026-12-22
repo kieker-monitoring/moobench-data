@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797941075621,
+  "lastUpdate": 1797941247007,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -340464,6 +340464,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 4344.48,
             "range": "4383.93",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "45f13d716ea8f259f67bedf723064d4e25b6bade",
+          "message": "Rename receivers to receiver-kieker and receiver-otlp",
+          "timestamp": "2026-12-22T10:12:35+01:00",
+          "tree_id": "fe9e1c1e5aa1d0571362a09189fe1f4a1cdf6806",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/45f13d716ea8f259f67bedf723064d4e25b6bade"
+        },
+        "date": 1797941246931,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 29.5495,
+            "range": "29.5991",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 31.0261,
+            "range": "31.1214",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 9167.34,
+            "range": "9250.8",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 4637.07,
+            "range": "4691.99",
             "unit": "ns"
           }
         ]
