@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797948565883,
+  "lastUpdate": 1797948732654,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -341200,6 +341200,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3962.69,
             "range": "3988.13",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "9d1aa5f4278137e9ee61ce5d923b6ad6806b25f6",
+          "message": "Add receiver-otlp configuration for C#",
+          "timestamp": "2026-12-22T10:39:10+01:00",
+          "tree_id": "2be0c7ac58ea5dda22e883e1f14ee166ab0a2d20",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/9d1aa5f4278137e9ee61ce5d923b6ad6806b25f6"
+        },
+        "date": 1797948732597,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 28.8757,
+            "range": "28.9159",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 31.4669,
+            "range": "31.7726",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6840.76,
+            "range": "6853.46",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 2988.17,
+            "range": "3020.03",
             "unit": "ns"
           }
         ]
