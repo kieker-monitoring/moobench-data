@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797964079655,
+  "lastUpdate": 1797966118282,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -297724,6 +297724,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1228.91,
             "range": "1229.81",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "154c27c4b58487d5e8f995bb7e4a40929ce5198e",
+          "message": "Use gradle cache whenever possible",
+          "timestamp": "2026-12-22T18:21:31+01:00",
+          "tree_id": "35058af7f793dddfd31e04a88cb28c91e31ba65d",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/154c27c4b58487d5e8f995bb7e4a40929ce5198e"
+        },
+        "date": 1797966118230,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.4395,
+            "range": "35.4403",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 566.83,
+            "range": "567.009",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3193.19,
+            "range": "3193.48",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3252.48,
+            "range": "3253.86",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1480.67,
+            "range": "1481.17",
             "unit": "ns"
           }
         ]
