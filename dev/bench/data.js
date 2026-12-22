@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797944190557,
+  "lastUpdate": 1797944711640,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -241745,6 +241745,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 3384.59,
             "range": "3457.84",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "623e8b7be11a3e8608c791e7d3b832aff8b6b484",
+          "message": "Add empty receiver-otlp configuration as default configuration",
+          "timestamp": "2026-12-22T10:41:57+01:00",
+          "tree_id": "3cf35d1e65f25236be60fcc67762d79aa1326892",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/623e8b7be11a3e8608c791e7d3b832aff8b6b484"
+        },
+        "date": 1797944711565,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7746,
+            "range": "44.7748",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 147.126,
+            "range": "147.253",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3632.39,
+            "range": "3707.12",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3405.02,
+            "range": "3514.22",
             "unit": "ns"
           }
         ]
