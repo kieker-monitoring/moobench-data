@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798021037858,
+  "lastUpdate": 1798021180497,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -127019,6 +127019,52 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2116.79,
             "range": "2117.61",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "8d246a524274c54aa00008fde662aebb6b254861",
+          "message": "Support gRPC otlp export for c++",
+          "timestamp": "2026-12-22T19:18:20Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/8d246a524274c54aa00008fde662aebb6b254861"
+        },
+        "date": 1798021180445,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.5094,
+            "range": "37.542",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1576.16,
+            "range": "1576.73",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2694.22,
+            "range": "2694.94",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2369.88,
+            "range": "2370.58",
             "unit": "ns"
           }
         ]
