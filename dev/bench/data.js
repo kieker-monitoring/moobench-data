@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798037929096,
+  "lastUpdate": 1798039992578,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -298310,6 +298310,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2042.99,
             "range": "2044.67",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "2edc6d39dc468ccd4baf5405feb5d92108a62798",
+          "message": "Also support otel via gRPC export for PHP",
+          "timestamp": "2026-12-23T14:52:13+01:00",
+          "tree_id": "cfb755cdbe9f25b2754503f5032fe606b648bd52",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/2edc6d39dc468ccd4baf5405feb5d92108a62798"
+        },
+        "date": 1798039992519,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.188,
+            "range": "37.1881",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 654.877,
+            "range": "655.394",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3682.02,
+            "range": "3683.09",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3465.96,
+            "range": "3825.44",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1585.84,
+            "range": "1586.11",
             "unit": "ns"
           }
         ]
