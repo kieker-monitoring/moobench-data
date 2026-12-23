@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798039992578,
+  "lastUpdate": 1798043460377,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -342410,6 +342410,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3072.98,
             "range": "3097.61",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "2edc6d39dc468ccd4baf5405feb5d92108a62798",
+          "message": "Also support otel via gRPC export for PHP",
+          "timestamp": "2026-12-23T14:52:13+01:00",
+          "tree_id": "cfb755cdbe9f25b2754503f5032fe606b648bd52",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/2edc6d39dc468ccd4baf5405feb5d92108a62798"
+        },
+        "date": 1798043460316,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.0491,
+            "range": "37.0491",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 37.5288,
+            "range": "37.5371",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 8086.16,
+            "range": "8144.44",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 4032.18,
+            "range": "4088.8",
             "unit": "ns"
           }
         ]
