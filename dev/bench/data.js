@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797977740769,
+  "lastUpdate": 1798021037858,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -66843,6 +66843,52 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 809.524,
             "range": "813.593",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "8d246a524274c54aa00008fde662aebb6b254861",
+          "message": "Support gRPC otlp export for c++",
+          "timestamp": "2026-12-22T19:18:20Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/8d246a524274c54aa00008fde662aebb6b254861"
+        },
+        "date": 1798021037794,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7985,
+            "range": "44.8002",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 48.5292,
+            "range": "48.5301",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 478.325,
+            "range": "478.414",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 979.565,
+            "range": "980.371",
             "unit": "ns"
           }
         ]
