@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798458424479,
+  "lastUpdate": 1798458970192,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -167722,6 +167722,52 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 2502.98,
             "range": "2513.26",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "David Georg Reichelt",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "2edc6d39dc468ccd4baf5405feb5d92108a62798",
+          "message": "Also support otel via gRPC export for PHP",
+          "timestamp": "2026-12-23T13:52:13Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/2edc6d39dc468ccd4baf5405feb5d92108a62798"
+        },
+        "date": 1798458970145,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 43.7852,
+            "range": "43.7887",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 54.6033,
+            "range": "54.6235",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 675.4,
+            "range": "675.811",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 2205.11,
+            "range": "2207.8",
             "unit": "ns"
           }
         ]
