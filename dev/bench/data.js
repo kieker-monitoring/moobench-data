@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798574961739,
+  "lastUpdate": 1798575099792,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -344462,6 +344462,53 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 4962.94,
             "range": "5001.21",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "husseingemei@Husseins-MacBook-Pro.local",
+            "name": "Hussein Gemei"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "585b635bb35db17f42c5e344eaff59d68e57020c",
+          "message": "Remove the JavaScript depth cap and match Java's leaf branch",
+          "timestamp": "2026-12-29T18:23:02+01:00",
+          "tree_id": "363c12db06c520bd37cdf816a8eca1751453ad83",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/585b635bb35db17f42c5e344eaff59d68e57020c"
+        },
+        "date": 1798575099730,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.0585,
+            "range": "37.0587",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 38.0207,
+            "range": "38.0622",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 7435.43,
+            "range": "7537.63",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3721.62,
+            "range": "3775.3",
             "unit": "ns"
           }
         ]
