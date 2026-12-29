@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798574399393,
+  "lastUpdate": 1798574961739,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -344414,6 +344414,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3701.42,
             "range": "3726.37",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "f05f2d33fd911615779ae1837cfd0b420b70d293",
+          "message": "Adapt log and logfile names of Otel-python to other frameworks",
+          "timestamp": "2026-12-29T18:10:11+01:00",
+          "tree_id": "3ed34726061d6002216bec17dc5c73ff0d432c6c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f05f2d33fd911615779ae1837cfd0b420b70d293"
+        },
+        "date": 1798574961659,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.4672,
+            "range": "44.4673",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 44.9719,
+            "range": "44.9748",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 10603.9,
+            "range": "10763.5",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 4962.94,
+            "range": "5001.21",
             "unit": "ns"
           }
         ]
