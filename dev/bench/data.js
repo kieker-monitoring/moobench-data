@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798571255663,
+  "lastUpdate": 1798571610503,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -127855,6 +127855,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2611.71,
             "range": "2612.48",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "12345c7273ef556bce611b523d8ee29902f73fe0",
+          "message": "Update README installation on Alma 10",
+          "timestamp": "2026-12-29T19:13:38+01:00",
+          "tree_id": "71aa437c1972ccf1f9fd6af357227c6a428de99f",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/12345c7273ef556bce611b523d8ee29902f73fe0"
+        },
+        "date": 1798571610457,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.0778,
+            "range": "34.0909",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 921.499,
+            "range": "922.445",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 1681.17,
+            "range": "1681.88",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1501.08,
+            "range": "1502.88",
             "unit": "ns"
           }
         ]
