@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798568962298,
+  "lastUpdate": 1798570571851,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -299787,6 +299787,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1150.81,
             "range": "1151.85",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "f05f2d33fd911615779ae1837cfd0b420b70d293",
+          "message": "Adapt log and logfile names of Otel-python to other frameworks",
+          "timestamp": "2026-12-29T18:10:11+01:00",
+          "tree_id": "3ed34726061d6002216bec17dc5c73ff0d432c6c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f05f2d33fd911615779ae1837cfd0b420b70d293"
+        },
+        "date": 1798570571773,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7124,
+            "range": "44.7125",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 852.65,
+            "range": "852.941",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 5071.69,
+            "range": "5072.28",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 5321.37,
+            "range": "5322.54",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2032.52,
+            "range": "2033.8",
             "unit": "ns"
           }
         ]
