@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798567773195,
+  "lastUpdate": 1798568104398,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -392426,6 +392426,65 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 10135.1,
             "range": "10137.8",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "husseingemei@Husseins-MacBook-Pro.local",
+            "name": "Hussein Gemei"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "585b635bb35db17f42c5e344eaff59d68e57020c",
+          "message": "Remove the JavaScript depth cap and match Java's leaf branch",
+          "timestamp": "2026-12-29T18:23:02+01:00",
+          "tree_id": "363c12db06c520bd37cdf816a8eca1751453ad83",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/585b635bb35db17f42c5e344eaff59d68e57020c"
+        },
+        "date": 1798568104330,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 44.7179,
+            "range": "44.7518",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 529.16,
+            "range": "529.274",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 59.7215,
+            "range": "59.7294",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 1965.95,
+            "range": "1966.17",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 483.654,
+            "range": "484.812",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 11199.2,
+            "range": "11203.6",
             "unit": "ns"
           }
         ]
