@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798567693305,
+  "lastUpdate": 1798567773195,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -67213,6 +67213,53 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1477.82,
             "range": "1479.48",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "husseingemei@Husseins-MacBook-Pro.local",
+            "name": "Hussein Gemei"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "585b635bb35db17f42c5e344eaff59d68e57020c",
+          "message": "Remove the JavaScript depth cap and match Java's leaf branch",
+          "timestamp": "2026-12-29T18:23:02+01:00",
+          "tree_id": "363c12db06c520bd37cdf816a8eca1751453ad83",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/585b635bb35db17f42c5e344eaff59d68e57020c"
+        },
+        "date": 1798567773149,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 32.8279,
+            "range": "32.837",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 35.2666,
+            "range": "35.2786",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 332.505,
+            "range": "332.753",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 839.355,
+            "range": "840.319",
             "unit": "ns"
           }
         ]
