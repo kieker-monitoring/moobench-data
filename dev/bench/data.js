@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798568104398,
+  "lastUpdate": 1798568206653,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -127760,6 +127760,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2627.78,
             "range": "2628.38",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "f05f2d33fd911615779ae1837cfd0b420b70d293",
+          "message": "Adapt log and logfile names of Otel-python to other frameworks",
+          "timestamp": "2026-12-29T18:10:11+01:00",
+          "tree_id": "3ed34726061d6002216bec17dc5c73ff0d432c6c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/f05f2d33fd911615779ae1837cfd0b420b70d293"
+        },
+        "date": 1798568206578,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7567,
+            "range": "44.757",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1806.2,
+            "range": "1807.46",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2965.31,
+            "range": "2965.88",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2600.3,
+            "range": "2601.97",
             "unit": "ns"
           }
         ]
