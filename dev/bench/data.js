@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798629529795,
+  "lastUpdate": 1798632025907,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -300182,6 +300182,58 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2016.33,
             "range": "2017.08",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "12345c7273ef556bce611b523d8ee29902f73fe0",
+          "message": "Update README installation on Alma 10",
+          "timestamp": "2026-12-29T18:13:38Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/12345c7273ef556bce611b523d8ee29902f73fe0"
+        },
+        "date": 1798632025864,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 35.5666,
+            "range": "35.5679",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 564.341,
+            "range": "564.487",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 3194.15,
+            "range": "3194.42",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 3266.07,
+            "range": "3266.3",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1472.66,
+            "range": "1472.87",
             "unit": "ns"
           }
         ]
