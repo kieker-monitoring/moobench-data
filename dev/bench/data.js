@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798718752757,
+  "lastUpdate": 1798721536085,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -344983,6 +344983,52 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 4677.29,
             "range": "4735.6",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "12345c7273ef556bce611b523d8ee29902f73fe0",
+          "message": "Update README installation on Alma 10",
+          "timestamp": "2026-12-29T18:13:38Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/12345c7273ef556bce611b523d8ee29902f73fe0"
+        },
+        "date": 1798721536005,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.8525,
+            "range": "34.9104",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 35.8036,
+            "range": "35.8588",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6503.25,
+            "range": "6597.66",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3071.93,
+            "range": "3113.5",
             "unit": "ns"
           }
         ]
