@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798738707568,
+  "lastUpdate": 1798738814256,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -244274,6 +244274,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 4188.44,
             "range": "4260.02",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "1b7958abe3957921ba5bb2bd96ea1c74934e8514",
+          "message": "Also store receiver logs",
+          "timestamp": "2026-12-31T17:42:24+01:00",
+          "tree_id": "3b70c90e8ce64f38b73a38d937dc00f06280848e",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/1b7958abe3957921ba5bb2bd96ea1c74934e8514"
+        },
+        "date": 1798738814181,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7279,
+            "range": "44.7279",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 148.744,
+            "range": "149.215",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3615.36,
+            "range": "3714.32",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3606.3,
+            "range": "3692.85",
             "unit": "ns"
           }
         ]
