@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798843298913,
+  "lastUpdate": 1798845099652,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -381767,6 +381767,72 @@ window.BENCHMARK_DATA = {
             "name": "Binary TCP - B",
             "value": 42923.8,
             "range": "42930.3",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "8edd9e9842344a119194a111095e7d4c9ef6e61f",
+          "message": "Remove unnecessary root span in otel python",
+          "timestamp": "2027-01-01T22:01:21+01:00",
+          "tree_id": "80407b7a89afc3b2d7566af52ad6abfebf575287",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/8edd9e9842344a119194a111095e7d4c9ef6e61f"
+        },
+        "date": 1798845099590,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 253.708,
+            "range": "253.775",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe - A",
+            "value": 633.652,
+            "range": "639.82",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe - B",
+            "value": 623.002,
+            "range": "623.152",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging - A",
+            "value": 19810.9,
+            "range": "19811.7",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging - B",
+            "value": 5635.85,
+            "range": "5636.25",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary TCP - A",
+            "value": 64068.8,
+            "range": "64074.9",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary TCP - B",
+            "value": 42904.3,
+            "range": "42909.6",
             "unit": "ns"
           }
         ]
