@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798904278870,
+  "lastUpdate": 1798904613820,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -244838,6 +244838,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 2822.23,
             "range": "2828.01",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "4006812763e874c6d10de1b26c73aaa1187276f5",
+          "message": "Store FQN since this is a more realistic behavior (as done in Java)",
+          "timestamp": "2027-01-02T15:45:37+01:00",
+          "tree_id": "d96949f51b3d6297c0443fd03de610ca208c84b3",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/4006812763e874c6d10de1b26c73aaa1187276f5"
+        },
+        "date": 1798904613749,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.705,
+            "range": "44.7051",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 148.667,
+            "range": "148.94",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 3358.07,
+            "range": "3477.34",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 3753.81,
+            "range": "3830.57",
             "unit": "ns"
           }
         ]
