@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798904721775,
+  "lastUpdate": 1798904932295,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -128511,6 +128511,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2610.99,
             "range": "2612.06",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "3f757aedf74e756f3b9065ca473232dc66b33000",
+          "message": "Use FQN in go",
+          "timestamp": "2027-01-02T15:47:37+01:00",
+          "tree_id": "4b4ab58b965d83d86798981ff1aeaded853adcb4",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/3f757aedf74e756f3b9065ca473232dc66b33000"
+        },
+        "date": 1798904932246,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.1488,
+            "range": "34.1617",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 914.861,
+            "range": "915.423",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 1692.75,
+            "range": "1695.05",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1513.62,
+            "range": "1515.46",
             "unit": "ns"
           }
         ]
