@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798908377838,
+  "lastUpdate": 1798910038362,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -346587,6 +346587,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3769.79,
             "range": "3804.79",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "4006812763e874c6d10de1b26c73aaa1187276f5",
+          "message": "Store FQN since this is a more realistic behavior (as done in Java)",
+          "timestamp": "2027-01-02T15:45:37+01:00",
+          "tree_id": "d96949f51b3d6297c0443fd03de610ca208c84b3",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/4006812763e874c6d10de1b26c73aaa1187276f5"
+        },
+        "date": 1798910038305,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 36.3759,
+            "range": "36.3924",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 36.372,
+            "range": "36.3769",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6724.04,
+            "range": "6785.96",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3052.87,
+            "range": "3083.6",
             "unit": "ns"
           }
         ]
