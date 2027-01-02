@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798886818184,
+  "lastUpdate": 1798886872905,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -128417,6 +128417,52 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2594.64,
             "range": "2595.46",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "8edd9e9842344a119194a111095e7d4c9ef6e61f",
+          "message": "Remove unnecessary root span in otel python",
+          "timestamp": "2027-01-01T21:01:21Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/8edd9e9842344a119194a111095e7d4c9ef6e61f"
+        },
+        "date": 1798886872847,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 44.7641,
+            "range": "44.7642",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1804.95,
+            "range": "1805.69",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2963.44,
+            "range": "2964.2",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2610.99,
+            "range": "2612.06",
             "unit": "ns"
           }
         ]
