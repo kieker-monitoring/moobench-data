@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798906214485,
+  "lastUpdate": 1798907124341,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -245078,6 +245078,54 @@ window.BENCHMARK_DATA = {
             "name": "Writing without sanitizing fields",
             "value": 4645.11,
             "range": "4669.28",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "509b4d17f594b26c8a6c99b52430241396ab995c",
+          "message": "Use FQN in Python",
+          "timestamp": "2027-01-02T15:51:03+01:00",
+          "tree_id": "d4ed3d3df6d0f6e5bf2dad1edc9d557134c6af1c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/509b4d17f594b26c8a6c99b52430241396ab995c"
+        },
+        "date": 1798907124294,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 33.7102,
+            "range": "33.7198",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 79.8475,
+            "range": "81.3028",
+            "unit": "ns"
+          },
+          {
+            "name": "Regular Writing",
+            "value": 2771.7,
+            "range": "2774.03",
+            "unit": "ns"
+          },
+          {
+            "name": "Writing without sanitizing fields",
+            "value": 2730.84,
+            "range": "2735.44",
             "unit": "ns"
           }
         ]
