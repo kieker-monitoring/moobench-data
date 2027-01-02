@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798886182596,
+  "lastUpdate": 1798886818184,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -395017,6 +395017,64 @@ window.BENCHMARK_DATA = {
             "name": "Instrumentation JS with KPerf",
             "value": 7077.96,
             "range": "7082.43",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "committer": {
+            "name": "DaGeRe",
+            "username": "DaGeRe",
+            "email": "davidgeorg_reichelt@dagere.de"
+          },
+          "id": "8edd9e9842344a119194a111095e7d4c9ef6e61f",
+          "message": "Remove unnecessary root span in otel python",
+          "timestamp": "2027-01-01T21:01:21Z",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/8edd9e9842344a119194a111095e7d4c9ef6e61f"
+        },
+        "date": 1798886818138,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation Java",
+            "value": 39.6448,
+            "range": "39.6641",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Java with KPerf",
+            "value": 448.264,
+            "range": "448.373",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation Native",
+            "value": 51.2515,
+            "range": "51.2595",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation Native with KPerf",
+            "value": 1738.76,
+            "range": "1738.9",
+            "unit": "ns"
+          },
+          {
+            "name": "No instrumentation JS",
+            "value": 354.303,
+            "range": "354.392",
+            "unit": "ns"
+          },
+          {
+            "name": "Instrumentation JS with KPerf",
+            "value": 8327.04,
+            "range": "8327.67",
             "unit": "ns"
           }
         ]
