@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798893636238,
+  "lastUpdate": 1798904006778,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -67540,6 +67540,54 @@ window.BENCHMARK_DATA = {
             "name": "Binary file",
             "value": 1518.43,
             "range": "1521.73",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "3f757aedf74e756f3b9065ca473232dc66b33000",
+          "message": "Use FQN in go",
+          "timestamp": "2027-01-02T15:47:37+01:00",
+          "tree_id": "4b4ab58b965d83d86798981ff1aeaded853adcb4",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/3f757aedf74e756f3b9065ca473232dc66b33000"
+        },
+        "date": 1798904006709,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 28.5098,
+            "range": "28.5111",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 38.0113,
+            "range": "38.0393",
+            "unit": "ns"
+          },
+          {
+            "name": "No collection",
+            "value": 440.749,
+            "range": "440.763",
+            "unit": "ns"
+          },
+          {
+            "name": "Binary file",
+            "value": 1235.6,
+            "range": "1238.07",
             "unit": "ns"
           }
         ]
