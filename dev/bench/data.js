@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798907616056,
+  "lastUpdate": 1798908297481,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -301692,6 +301692,60 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 2050.41,
             "range": "2052.05",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "287adbe15db62a28eb4ae732001de21d6e939753",
+          "message": "Use FQN in PHP",
+          "timestamp": "2027-01-02T15:50:37+01:00",
+          "tree_id": "40bfb5fb1e310c723550b9fb8f8dc956a4d0b494",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/287adbe15db62a28eb4ae732001de21d6e939753"
+        },
+        "date": 1798908297408,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 37.1948,
+            "range": "37.2047",
+            "unit": "ns"
+          },
+          {
+            "name": "Deactivated probe",
+            "value": 751.798,
+            "range": "752.129",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 4365.61,
+            "range": "4366.12",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 4418.87,
+            "range": "4419.43",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 1881.72,
+            "range": "1882.12",
             "unit": "ns"
           }
         ]
