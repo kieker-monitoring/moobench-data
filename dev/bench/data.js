@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798904932295,
+  "lastUpdate": 1798905147119,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -128559,6 +128559,54 @@ window.BENCHMARK_DATA = {
             "name": "Prometheus",
             "value": 1513.62,
             "range": "1515.46",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "4006812763e874c6d10de1b26c73aaa1187276f5",
+          "message": "Store FQN since this is a more realistic behavior (as done in Java)",
+          "timestamp": "2027-01-02T15:45:37+01:00",
+          "tree_id": "d96949f51b3d6297c0443fd03de610ca208c84b3",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/4006812763e874c6d10de1b26c73aaa1187276f5"
+        },
+        "date": 1798905147042,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 47.9617,
+            "range": "47.962",
+            "unit": "ns"
+          },
+          {
+            "name": "No logging",
+            "value": 1606.52,
+            "range": "1607.68",
+            "unit": "ns"
+          },
+          {
+            "name": "Zipkin",
+            "value": 2667.37,
+            "range": "2667.85",
+            "unit": "ns"
+          },
+          {
+            "name": "Prometheus",
+            "value": 2360.53,
+            "range": "2361.24",
             "unit": "ns"
           }
         ]
