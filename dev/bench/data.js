@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798913669472,
+  "lastUpdate": 1798914185046,
   "repoUrl": "https://github.com/kieker-monitoring/moobench",
   "entries": {
     "Kieker-java": [
@@ -346737,6 +346737,54 @@ window.BENCHMARK_DATA = {
             "name": "Pinpoint Sampling",
             "value": 3890.01,
             "range": "3943.08",
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "committer": {
+            "email": "davidgeorg_reichelt@dagere.de",
+            "name": "DaGeRe",
+            "username": "DaGeRe"
+          },
+          "distinct": true,
+          "id": "509b4d17f594b26c8a6c99b52430241396ab995c",
+          "message": "Use FQN in Python",
+          "timestamp": "2027-01-02T15:51:03+01:00",
+          "tree_id": "d4ed3d3df6d0f6e5bf2dad1edc9d557134c6af1c",
+          "url": "https://github.com/kieker-monitoring/moobench/commit/509b4d17f594b26c8a6c99b52430241396ab995c"
+        },
+        "date": 1798914184995,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "No instrumentation",
+            "value": 34.836,
+            "range": "34.8528",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Deactivated",
+            "value": 34.5419,
+            "range": "34.5895",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Basic",
+            "value": 6442.59,
+            "range": "6565.1",
+            "unit": "ns"
+          },
+          {
+            "name": "Pinpoint Sampling",
+            "value": 3055.22,
+            "range": "3135.19",
             "unit": "ns"
           }
         ]
